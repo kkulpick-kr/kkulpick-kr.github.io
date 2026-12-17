@@ -4,7 +4,7 @@
     "필드": {
       "id": "고유 ID. 다른 상품과 겹치지 않게 (예: living-001)",
       "status": "live = 링크 연결됨 / pending = 준비 중(링크 연결 대기 중으로 표시)",
-      "category": "living | beauty | pet | digital 중 하나",
+      "category": "living | beauty | digital 중 하나",
       "title": "상품 이름 (판매처 표기 그대로)",
       "image": "상품 이미지 경로 또는 URL. 비우면 회색 준비중 아이콘이 나옵니다",
       "price": "판매가. 숫자만 (예: 8930). 수시로 바뀌는 특가는 null로 두고 priceText 사용",
@@ -37,7 +37,6 @@
     { "id": "all", "label": "전체" },
     { "id": "living", "label": "생활·주방" },
     { "id": "beauty", "label": "뷰티" },
-    { "id": "pet", "label": "반려동물" },
     { "id": "digital", "label": "디지털" }
   ],
   "items": [
@@ -59,18 +58,6 @@
       "status": "pending",
       "category": "beauty",
       "title": "데일리 뷰티 특가 자리",
-      "image": "",
-      "price": null,
-      "originalPrice": null,
-      "discount": null,
-      "note": "",
-      "link": ""
-    },
-    {
-      "id": "slot-pet",
-      "status": "pending",
-      "category": "pet",
-      "title": "고양이 간식·용품 특가 자리",
       "image": "",
       "price": null,
       "originalPrice": null,
