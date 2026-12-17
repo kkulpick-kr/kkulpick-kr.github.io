@@ -67,6 +67,32 @@
       "link": "https://link.coupang.com/a/jypfyjezEO"
     },
     {
+      "id": "living-003",
+      "status": "live",
+      "category": "living",
+      "title": "오아 듀얼 미스트맥스 무선 미니 가습기",
+      "image": "assets/prod_oa_dualmist_max.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "700ml 대용량 · 듀얼 분사 무선 · 통세척 초음파 가습기",
+      "link": "https://link.coupang.com/a/jypHapM2to"
+    },
+    {
+      "id": "living-004",
+      "status": "live",
+      "category": "living",
+      "title": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "image": "assets/prod_homplanet_steamiron.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "15초 초고속 예열 · 핸디+스탠드 겸용 · 0.28L 대용량 물통",
+      "link": "https://link.coupang.com/a/jypNEk7NPU"
+    },
+    {
       "id": "slot-digital",
       "status": "pending",
       "category": "digital",
