@@ -54,16 +54,17 @@
       "link": "https://link.coupang.com/a/jyeSycN6L6"
     },
     {
-      "id": "slot-beauty",
-      "status": "pending",
+      "id": "beauty-002",
+      "status": "live",
       "category": "beauty",
-      "title": "데일리 뷰티 특가 자리",
-      "image": "",
+      "title": "바렌 양면 스테인레스 발각질제거기",
+      "image": "assets/prod_baren_footfile.jpg",
       "price": null,
+      "priceText": "지금 특가 확인",
       "originalPrice": null,
       "discount": null,
-      "note": "",
-      "link": ""
+      "note": "304 스테인리스 양면 · 굵은 각질/미세 각질 케어 · 마른 발 바로 사용",
+      "link": "https://link.coupang.com/a/jypfyjezEO"
     },
     {
       "id": "slot-digital",
