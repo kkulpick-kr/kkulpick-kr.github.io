@@ -30,7 +30,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "partnerId": "AF1680101",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -104,6 +104,19 @@
       "discount": 48,
       "note": "로켓배송 · 초강력 자석 부착 · 2개입",
       "link": "https://link.coupang.com/a/jyy0CBMxJQ"
+    },
+    {
+      "id": "living-006",
+      "status": "live",
+      "category": "living",
+      "title": "핫방 원터치 모던 난방텐트 2인용(퀸) · 모던 그레이 + 보관가방",
+      "image": "assets/prod_hotbang_tent.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "로켓배송 · 원터치 돔형 · 퀸 150×200cm · 보관가방 포함",
+      "link": "https://link.coupang.com/a/jyMLxubfUW"
     },
     {
       "id": "slot-digital",
