@@ -1,6 +1,6 @@
 # 꿀픽박스 · 오늘의 마감임박 특가
 
-꿀픽박스(YouTube·TikTok·네이버 클립 @kkulpick_kr)의 추천템 특가를 모아 두는 페이지입니다. 생활·뷰티·디지털 꿀템을 직접 써보고 올립니다.
+꿀픽박스(YouTube·TikTok @kkulpick_box · 네이버 클립 @kkulpick_kr)의 추천템 특가를 모아 두는 페이지입니다. 생활·뷰티·디지털 꿀템을 직접 써보고 올립니다.
 GitHub Pages로 `https://kkulpick-kr.github.io/` 에서 열립니다.
 
 - `index.html` — 화면 (디자인·스크립트). 수정할 일 거의 없음
