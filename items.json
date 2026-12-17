@@ -1,0 +1,94 @@
+{
+  "_guide": {
+    "읽는법": "이 파일만 수정하면 페이지에 바로 반영됩니다. index.html은 건드리지 않아도 됩니다.",
+    "필드": {
+      "id": "고유 ID. 다른 상품과 겹치지 않게 (예: living-001)",
+      "status": "live = 링크 연결됨 / pending = 준비 중(링크 연결 대기 중으로 표시)",
+      "category": "living | beauty | pet | digital 중 하나",
+      "title": "상품 이름 (판매처 표기 그대로)",
+      "image": "상품 이미지 경로 또는 URL. 비우면 회색 준비중 아이콘이 나옵니다",
+      "price": "판매가. 숫자만 (예: 8930). 수시로 바뀌는 특가는 null로 두고 priceText 사용",
+      "priceText": "price가 null일 때 대신 보여줄 문구 (예: 지금 특가 확인)",
+      "originalPrice": "정가. 숫자만. 없으면 null",
+      "discount": "할인율(%). null이면 정가와 판매가로 자동 계산",
+      "note": "한 줄 설명 (예: 무선 충전식 · 6중날 · LED 표시창)",
+      "link": "쿠팡 파트너스 링크(link.coupang.com/...)만 넣습니다"
+    },
+    "예시": {
+      "id": "living-001",
+      "status": "live",
+      "category": "living",
+      "title": "크리넥스 안심 천연펄프 키친타월 12롤",
+      "image": "assets/prod_example.jpg",
+      "price": 11900,
+      "priceText": "",
+      "originalPrice": 54000,
+      "discount": 77,
+      "note": "무료배송 · 내일 도착 · 리뷰 10만",
+      "link": "https://link.coupang.com/a/..."
+    },
+    "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
+  },
+  "brand": "꿀픽",
+  "updatedAt": "2026-12-17",
+  "partnerId": "AF1680101",
+  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "categories": [
+    { "id": "all", "label": "전체" },
+    { "id": "living", "label": "생활·주방" },
+    { "id": "beauty", "label": "뷰티" },
+    { "id": "pet", "label": "반려동물" },
+    { "id": "digital", "label": "디지털" }
+  ],
+  "items": [
+    {
+      "id": "living-001",
+      "status": "live",
+      "category": "living",
+      "title": "멜리언스 무선 충전식 LED 보풀제거기 6중날",
+      "image": "assets/prod_meliens_bobul.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "무선 충전식 · 다이아몬드 6중날 · LED 표시창",
+      "link": "https://link.coupang.com/a/jyeSycN6L6"
+    },
+    {
+      "id": "slot-beauty",
+      "status": "pending",
+      "category": "beauty",
+      "title": "데일리 뷰티 특가 자리",
+      "image": "",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "slot-pet",
+      "status": "pending",
+      "category": "pet",
+      "title": "고양이 간식·용품 특가 자리",
+      "image": "",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "note": "",
+      "link": ""
+    },
+    {
+      "id": "slot-digital",
+      "status": "pending",
+      "category": "digital",
+      "title": "디지털·가젯 특가 자리",
+      "image": "",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "note": "",
+      "link": ""
+    }
+  ]
+}
