@@ -12,7 +12,8 @@
       "originalPrice": "정가. 숫자만. 없으면 null",
       "discount": "할인율(%). null이면 정가와 판매가로 자동 계산",
       "note": "한 줄 설명 (예: 무선 충전식 · 6중날 · LED 표시창)",
-      "link": "쿠팡 파트너스 링크(link.coupang.com/...)만 넣습니다"
+      "link": "쿠팡 파트너스 링크(link.coupang.com/...)만 넣습니다",
+      "links": "선택. 색상·옵션별 파트너스 링크가 여러 개면 [{label, link, swatch}] 배열로 넣습니다. 있으면 카드 버튼이 옵션별로 나뉩니다"
     },
     "예시": {
       "id": "living-001",
@@ -117,6 +118,23 @@
       "discount": null,
       "note": "로켓배송 · 원터치 돔형 · 퀸 150×200cm · 보관가방 포함",
       "link": "https://link.coupang.com/a/jyMLxubfUW"
+    },
+    {
+      "id": "living-007",
+      "status": "live",
+      "category": "living",
+      "title": "바우아토 핸딕스 프로제트 무선 핸디 청소기 · 화이트/블랙",
+      "image": "assets/prod_bauato_handix_vac.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "6,500Pa 강력 흡입 · 430g 초경량 · 핸디+스틱 2in1 · C타입 충전",
+      "link": "https://link.coupang.com/a/jzOdRkPWRE",
+      "links": [
+        { "label": "화이트", "link": "https://link.coupang.com/a/jzOdRkPWRE", "swatch": "white" },
+        { "label": "블랙", "link": "https://link.coupang.com/a/jzOeooF25Z", "swatch": "black" }
+      ]
     },
     {
       "id": "slot-digital",

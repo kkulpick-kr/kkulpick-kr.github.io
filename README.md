@@ -41,6 +41,7 @@ GitHub Pages로 `https://kkulpick-kr.github.io/` 에서 열립니다.
 | `discount` | 할인율(%). `null`이면 정가·판매가로 자동 계산 |
 | `note` | 한 줄 설명 (배송·리뷰 등) |
 | `link` | **쿠팡 파트너스 링크만** |
+| `links` | (선택) 색상·옵션별 파트너스 링크가 여러 개일 때: `[{ "label": "화이트", "link": "https://link.coupang.com/a/...", "swatch": "white" }]`. 있으면 카드 버튼이 옵션별 2개로 나뉩니다. `swatch`는 `white`·`black` 중 하나(없어도 됨) |
 
 3. 맨 위 `"updatedAt"` 을 그날 날짜로 바꿉니다. (예: `"2026-12-14"`)
 

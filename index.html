@@ -296,6 +296,17 @@
   .cta:hover{background:var(--accent-press)}
   .cta:active{transform:scale(.99)}
   .cta svg{width:14px;height:14px}
+  .cta-row{
+    margin-top:auto;
+    display:grid;grid-template-columns:1fr 1fr;gap:6px;
+  }
+  .cta-row .cta{margin-top:0;min-width:0;padding:0 6px;gap:5px;font-size:12px;white-space:nowrap}
+  .cta--variant .swatch{
+    width:9px;height:9px;border-radius:50%;flex:0 0 auto;
+    border:1px solid rgba(255,255,255,.65);
+  }
+  .cta--variant .swatch--white{background:#fff}
+  .cta--variant .swatch--black{background:#1B1418;border-color:rgba(255,255,255,.4)}
   .cta--pending{
     background:#fff;border:1px solid var(--line);color:var(--muted);font-weight:700;
     cursor:default;
@@ -464,6 +475,7 @@ const FALLBACK = {
     { id: "living-004", status: "live", category: "living", title: "홈플래닛 핸디형 스탠드 스팀다리미 MW-801", image: "assets/prod_homplanet_steamiron.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "15초 초고속 예열 · 핸디+스탠드 겸용 · 0.28L 대용량 물통", link: "https://link.coupang.com/a/jypNEk7NPU" },
     { id: "living-005", status: "live", category: "living", title: "코멧 초강력 냉장고 자석 선반 2개입", image: "assets/prod_comet_magnet_shelf.jpg", price: 10990, priceText: "", originalPrice: 21500, discount: 48, note: "로켓배송 · 초강력 자석 부착 · 2개입", link: "https://link.coupang.com/a/jyy0CBMxJQ" },
     { id: "living-006", status: "live", category: "living", title: "핫방 원터치 모던 난방텐트 2인용(퀸) · 모던 그레이 + 보관가방", image: "assets/prod_hotbang_tent.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "로켓배송 · 원터치 돔형 · 퀸 150×200cm · 보관가방 포함", link: "https://link.coupang.com/a/jyMLxubfUW" },
+    { id: "living-007", status: "live", category: "living", title: "바우아토 핸딕스 프로제트 무선 핸디 청소기 · 화이트/블랙", image: "assets/prod_bauato_handix_vac.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "6,500Pa 강력 흡입 · 430g 초경량 · 핸디+스틱 2in1 · C타입 충전", link: "https://link.coupang.com/a/jzOdRkPWRE", links: [{ label: "화이트", link: "https://link.coupang.com/a/jzOdRkPWRE", swatch: "white" }, { label: "블랙", link: "https://link.coupang.com/a/jzOeooF25Z", swatch: "black" }] },
     { id: "slot-digital", status: "pending", category: "digital", title: "디지털·가젯 특가 자리", image: "", price: null, originalPrice: null, discount: null, note: "", link: "" }
   ]
 };
@@ -507,7 +519,11 @@ function renderTabs() {
 }
 
 function cardHTML(item, index) {
-  const live = item.status === "live" && !!item.link;
+  // links: 색상·옵션별 파트너스 링크 배열(선택). 없으면 기존 link 하나를 쓴다.
+  const links = Array.isArray(item.links) && item.links.length
+    ? item.links.filter((v) => v && v.link)
+    : (item.link ? [{ label: "", link: item.link }] : []);
+  const live = item.status === "live" && links.length > 0;
   const cat = LABELS[item.category] || item.category || "";
   const icon = ICONS[item.category] || ICONS.living;
 
@@ -540,11 +556,22 @@ function cardHTML(item, index) {
   const note = item.note ? '<p class="card__note">' + esc(item.note) + "</p>" : "";
 
   // 버튼: 연결됨 = 특가 보러 가기 / 준비 중 = 링크 연결 대기 중 (곧 오픈)
-  const cta = live
-    ? '<a class="cta" href="' + esc(item.link) + '" target="_blank" rel="noopener noreferrer sponsored"'
-      + ' aria-label="' + esc(item.title) + ' 특가 보러 가기 (새 창)">특가 보러 가기'
-      + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>'
-    : '<span class="cta cta--pending" aria-disabled="true"><span>링크 연결 대기 중</span><span class="sub">(곧 오픈)</span></span>';
+  // 링크가 옵션별로 2개 이상이면 옵션 버튼을 나란히, 1개면 기존 단일 버튼
+  const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>';
+  let cta;
+  if (live && links.length > 1) {
+    cta = '<div class="cta-row">' + links.map((v) =>
+      '<a class="cta cta--variant" href="' + esc(v.link) + '" target="_blank" rel="noopener noreferrer sponsored"'
+        + ' aria-label="' + esc(item.title) + (v.label ? " " + esc(v.label) : "") + ' 특가 보러 가기 (새 창)">'
+        + (v.swatch ? '<span class="swatch swatch--' + esc(v.swatch) + '" aria-hidden="true"></span>' : "")
+        + esc(v.label || "특가 보기") + arrow + '</a>'
+    ).join("") + '</div>';
+  } else if (live) {
+    cta = '<a class="cta" href="' + esc(links[0].link) + '" target="_blank" rel="noopener noreferrer sponsored"'
+      + ' aria-label="' + esc(item.title) + ' 특가 보러 가기 (새 창)">특가 보러 가기' + arrow + '</a>';
+  } else {
+    cta = '<span class="cta cta--pending" aria-disabled="true"><span>링크 연결 대기 중</span><span class="sub">(곧 오픈)</span></span>';
+  }
 
   return '<article class="card ' + (live ? "card--live" : "card--pending") + '">' + media
     + '<div class="card__body">'
