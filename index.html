@@ -307,6 +307,12 @@
   }
   .cta--variant .swatch--white{background:#fff}
   .cta--variant .swatch--black{background:#1B1418;border-color:rgba(255,255,255,.4)}
+  @media (max-width:479px){
+    .cta-row{gap:4px}
+    .cta-row .cta{font-size:11px;padding:0 4px;gap:3px}
+    .cta--variant svg{display:none}
+    .cta--variant .swatch{width:8px;height:8px}
+  }
   .cta--pending{
     background:#fff;border:1px solid var(--line);color:var(--muted);font-weight:700;
     cursor:default;
