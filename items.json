@@ -137,6 +137,19 @@
       ]
     },
     {
+      "id": "living-009",
+      "status": "live",
+      "category": "living",
+      "title": "벨라쿠진 전동 와인 오프너 · 혼합색상 1세트",
+      "image": "assets/prod_bellacuzin_wine_opener.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "로켓배송 · 스테인리스+투명 PC · 받침대 겸용 호일커터 포함 · AA 건전지 4개 별매",
+      "link": "https://link.coupang.com/a/jzPdjjqXiC"
+    },
+    {
       "id": "slot-digital",
       "status": "pending",
       "category": "digital",
