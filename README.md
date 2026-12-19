@@ -11,7 +11,7 @@ GitHub Pages로 `https://kkulpick-kr.github.io/` 에서 열립니다.
 ## 상품 추가하는 방법
 
 1. 쿠팡 파트너스에서 상품을 골라 **간편 링크(`https://link.coupang.com/a/...`)** 를 복사합니다.
-2. `items.json` 의 `items` 배열에 아래 형식으로 한 칸 추가합니다.
+2. `items.json` 의 `items` 배열 **맨 끝**(준비 중 `pending` 자리 앞)에 아래 형식으로 한 칸 추가합니다. 페이지에는 **최신 상품이 맨 위(최신순)** 로 나오고, 준비 중 자리는 항상 맨 아래에 남습니다.
 
 ```json
 {

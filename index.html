@@ -462,6 +462,7 @@
 /* ─────────────────────────────────────────────────────────────
    꿀픽박스 · 오늘의 마감임박 특가
    상품은 items.json 하나만 수정하면 됩니다. (이 파일은 손대지 않아도 됨)
+   새 상품은 items.json의 items 배열 맨 끝에 추가하면 페이지 맨 위(최신순)에 표시됩니다.
 
    items.json 안의 상품 한 칸 형식:
    {
@@ -479,7 +480,7 @@
    ───────────────────────────────────────────────────────────── */
 
 const FALLBACK = {
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-19",
   partnerId: "AF1680101",
   categories: [
     { id: "all", label: "전체" },
@@ -496,6 +497,7 @@ const FALLBACK = {
     { id: "living-006", status: "live", category: "living", title: "핫방 원터치 모던 난방텐트 2인용(퀸) · 모던 그레이 + 보관가방", image: "assets/prod_hotbang_tent.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "로켓배송 · 원터치 돔형 · 퀸 150×200cm · 보관가방 포함", link: "https://link.coupang.com/a/jyMLxubfUW" },
     { id: "living-007", status: "live", category: "living", title: "바우아토 핸딕스 프로제트 무선 핸디 청소기 · 화이트/블랙", image: "assets/prod_bauato_handix_vac.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "6,500Pa 강력 흡입 · 430g 초경량 · 핸디+스틱 2in1 · C타입 충전", link: "https://link.coupang.com/a/jzOdRkPWRE", links: [{ label: "화이트", link: "https://link.coupang.com/a/jzOdRkPWRE", swatch: "white" }, { label: "블랙", link: "https://link.coupang.com/a/jzOeooF25Z", swatch: "black" }] },
     { id: "living-009", status: "live", category: "living", title: "벨라쿠진 전동 와인 오프너 · 혼합색상 1세트", image: "assets/prod_bellacuzin_wine_opener.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "로켓배송 · 스테인리스+투명 PC · 받침대 겸용 호일커터 포함 · AA 건전지 4개 별매", link: "https://link.coupang.com/a/jzPdjjqXiC" },
+    { id: "living-011", status: "live", category: "living", title: "에어로스핀 자기부상 달 무드등 · 에어로스핀-달", image: "assets/prod_aerospin_moon_lamp.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "자기부상 360° 자유 회전 · 터치 3way LED · 달 지름 13cm · 배송비 3,000원 별도", link: "https://link.coupang.com/a/jBFc2MAj6a" },
     { id: "slot-digital", status: "pending", category: "digital", title: "디지털·가젯 특가 자리", image: "", price: null, originalPrice: null, discount: null, note: "", link: "" }
   ]
 };
@@ -516,9 +518,24 @@ const esc = (s) => String(s == null ? "" : s)
   .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
   .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
+// 카드가 "live"로 그려지는지 (cardHTML의 live 판정과 같은 규칙)
+function isLiveItem(item) {
+  if (!item || item.status !== "live") return false;
+  const links = Array.isArray(item.links) && item.links.length
+    ? item.links.filter((v) => v && v.link)
+    : (item.link ? [{ link: item.link }] : []);
+  return links.length > 0;
+}
+
+// 최신순 정렬: items.json에는 새 상품을 배열 맨 끝에 추가한다(오래된 상품 → 최신 상품).
+// 화면에는 최신 상품이 맨 위에 오도록 live 상품을 뒤에서부터(역순으로) 그리고,
+// 준비 중(coming soon) 카드는 항상 맨 아래에 둔다.
 function itemsOf(category) {
   const all = (state.data.items || []);
-  return category === "all" ? all : all.filter((it) => it.category === category);
+  const inCat = category === "all" ? all : all.filter((it) => it.category === category);
+  const live = inCat.filter(isLiveItem).reverse();
+  const pending = inCat.filter((it) => !isLiveItem(it));
+  return live.concat(pending);
 }
 
 function prettyDate(value) {
