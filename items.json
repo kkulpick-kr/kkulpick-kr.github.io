@@ -31,7 +31,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "partnerId": "AF1680101",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -148,6 +148,19 @@
       "discount": null,
       "note": "로켓배송 · 스테인리스+투명 PC · 받침대 겸용 호일커터 포함 · AA 건전지 4개 별매",
       "link": "https://link.coupang.com/a/jzPdjjqXiC"
+    },
+    {
+      "id": "living-011",
+      "status": "live",
+      "category": "living",
+      "title": "에어로스핀 자기부상 달 무드등 · 에어로스핀-달",
+      "image": "assets/prod_aerospin_moon_lamp.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "자기부상 360° 자유 회전 · 터치 3way LED · 달 지름 13cm · 배송비 3,000원 별도",
+      "link": "https://link.coupang.com/a/jBFc2MAj6a"
     },
     {
       "id": "slot-digital",
