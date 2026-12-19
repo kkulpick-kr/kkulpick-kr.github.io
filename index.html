@@ -352,6 +352,16 @@
     word-break:keep-all;
   }
   .disclosure strong{color:var(--ink-2);font-weight:700}
+  .bizinfo{
+    margin:0 0 16px;
+    font-style:normal;
+    font-size:11.5px;line-height:1.75;color:#6F6B66;
+    word-break:keep-all;
+    font-variant-numeric:tabular-nums;
+  }
+  .bizinfo span{display:inline-block}
+  .bizinfo .sep{color:var(--line-strong);margin:0 5px}
+  .bizinfo strong{color:var(--ink-2);font-weight:700}
   .footer__row{
     display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;
     font-size:11px;color:var(--muted);
@@ -433,6 +443,10 @@
       <strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br />
       상품 가격·재고·배송 조건은 판매처 사정에 따라 실시간으로 변동될 수 있습니다.
     </p>
+    <address class="bizinfo" aria-label="사업자 정보">
+      <span><strong>엔엠컴퍼니</strong></span><span class="sep" aria-hidden="true">·</span><span>대표: 김나미</span><span class="sep" aria-hidden="true">·</span><span>사업자등록번호: 570-28-00686</span><br />
+      <span>사업장 소재지: 서울특별시 서초구 동산로14길 46-11, 1층 102호(양재동)</span>
+    </address>
     <div class="footer__row">
       <span class="partner-chip"><i aria-hidden="true"></i>운영 AF1680101</span>
       <span>© 2026 꿀픽박스 · NMCO</span>
