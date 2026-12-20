@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "partnerId": "AF1680101",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -162,6 +162,19 @@
       "discount": null,
       "note": "자기부상 360° 자유 회전 · 터치 3way LED · 달 지름 13cm · 배송비 3,000원 별도",
       "link": "https://link.coupang.com/a/jBFc2MAj6a"
+    },
+    {
+      "id": "digital-012",
+      "status": "live",
+      "category": "digital",
+      "title": "BIKASU 스마트 미니빔 HY300 · 빔프로젝터+스크린",
+      "image": "assets/prod_bikasu_hy300_projector.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "720p 네이티브 · 약 200안시 · 180° 회전 헤드 · 자동 키스톤 · 안드로이드 내장 · 로켓배송 무료배송",
+      "link": "https://link.coupang.com/a/jBS0YMKdqu"
     },
     {
       "id": "slot-digital",
