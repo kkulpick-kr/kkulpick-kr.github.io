@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<!-- Google Analytics 4 · 꿀픽박스 링크허브 (G-L3ZM4MTT96) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L3ZM4MTT96"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-L3ZM4MTT96');
+</script>
 <title>꿀픽박스 · 오늘의 마감임박 특가</title>
 <meta name="description" content="꿀픽박스가 직접 써보고 고른 생활·뷰티 꿀템 특가 모음. 지금 특가로 올라온 상품만 골라 담았습니다." />
 <meta name="theme-color" content="#FFD24C" />
@@ -13,7 +21,7 @@
 <meta property="og:description" content="꿀픽박스가 직접 써보고 고른 생활·뷰티 꿀템 특가 모음" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:url" content="https://kkulpick-kr.github.io/" />
-<meta property="og:image" content="https://kkulpick-kr.github.io/assets/og_kkulpick.jpg" />
+<meta property="og:image" content="https://kkulpick-kr.github.io/assets/og_kkulpick.jpg?v=20261222" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23FFD24C'/%3E%3Cpath d='M32 13c7.2 8.2 12.6 14.2 12.6 21.1A12.6 12.6 0 1 1 19.4 34C19.4 27.1 24.8 21.1 32 13Z' fill='%232E162B'/%3E%3C/svg%3E" />
 <!--
@@ -499,7 +507,7 @@ const FALLBACK = {
     { id: "living-009", status: "live", category: "living", title: "벨라쿠진 전동 와인 오프너 · 혼합색상 1세트", image: "assets/prod_bellacuzin_wine_opener.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "로켓배송 · 스테인리스+투명 PC · 받침대 겸용 호일커터 포함 · AA 건전지 4개 별매", link: "https://link.coupang.com/a/jzPdjjqXiC" },
     { id: "living-011", status: "live", category: "living", title: "에어로스핀 자기부상 달 무드등 · 에어로스핀-달", image: "assets/prod_aerospin_moon_lamp.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "자기부상 360° 자유 회전 · 터치 3way LED · 달 지름 13cm · 배송비 3,000원 별도", link: "https://link.coupang.com/a/jBFc2MAj6a" },
     { id: "digital-012", status: "live", category: "digital", title: "BIKASU 스마트 미니빔 HY300 · 빔프로젝터+스크린", image: "assets/prod_bikasu_hy300_projector.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "720p 네이티브 · 약 200안시 · 180° 회전 헤드 · 자동 키스톤 · 안드로이드 내장 · 로켓배송 무료배송", link: "https://link.coupang.com/a/jBS0YMKdqu" },
-    { id: "living-013", status: "live", category: "living", title: "달나라 롤러페인트 · 화이트 200g 1개", image: "assets/prod_dalnara_rollerpaint.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "정가 14,900원 → 쿠폰가 11,900원 · 로켓배송 무료배송 · 일체형 롤러+사포+마스킹테이프 구성 · 노루페인트 원료", link: "https://link.coupang.com/a/jESxxVAodo" },
+    { id: "living-013", status: "live", category: "living", title: "달나라 롤러페인트 · 화이트 200g 1개", image: "assets/prod_dalnara_rollerpaint.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "일체형 롤러+사포+마스킹테이프 구성 · 노루페인트 원료", link: "https://link.coupang.com/a/jESxxVAodo" },
     { id: "slot-digital", status: "pending", category: "digital", title: "디지털·가젯 특가 자리", image: "", price: null, originalPrice: null, discount: null, note: "", link: "" }
   ]
 };
@@ -601,12 +609,14 @@ function cardHTML(item, index) {
   if (live && links.length > 1) {
     cta = '<div class="cta-row">' + links.map((v) =>
       '<a class="cta cta--variant" href="' + esc(v.link) + '" target="_blank" rel="noopener noreferrer sponsored"'
+        + ' data-item-id="' + esc(item.id) + '" data-item-name="' + esc(item.title) + '"'
         + ' aria-label="' + esc(item.title) + (v.label ? " " + esc(v.label) : "") + ' 특가 보러 가기 (새 창)">'
         + (v.swatch ? '<span class="swatch swatch--' + esc(v.swatch) + '" aria-hidden="true"></span>' : "")
         + esc(v.label || "특가 보기") + arrow + '</a>'
     ).join("") + '</div>';
   } else if (live) {
     cta = '<a class="cta" href="' + esc(links[0].link) + '" target="_blank" rel="noopener noreferrer sponsored"'
+      + ' data-item-id="' + esc(item.id) + '" data-item-name="' + esc(item.title) + '"'
       + ' aria-label="' + esc(item.title) + ' 특가 보러 가기 (새 창)">특가 보러 가기' + arrow + '</a>';
   } else {
     cta = '<span class="cta cta--pending" aria-disabled="true"><span>링크 연결 대기 중</span><span class="sub">(곧 오픈)</span></span>';
@@ -632,12 +642,32 @@ function render() {
   $("#filter-label").textContent = cat ? cat.label : "전체";
 }
 
+// GA4 상품 클릭 추적: 쿠팡 파트너스 링크(a.cta)를 누르면 coupang_click 이벤트를 보낸다.
+// target="_blank"라 기본 이동을 막지 않고(preventDefault 없음) 이벤트만 전송한다.
+function trackCoupangClick(anchor) {
+  if (typeof window.gtag !== "function") return;
+  const url = anchor.getAttribute("href") || "";
+  if (!/^https?:\/\//i.test(url)) return;
+  try {
+    window.gtag("event", "coupang_click", {
+      item_id: anchor.dataset.itemId || "",
+      item_name: anchor.dataset.itemName || "",
+      destination_url: anchor.href,
+      source_ref: document.referrer || "direct"
+    });
+  } catch (err) { /* GA4 전송 실패가 링크 이동을 막지 않게 */ }
+}
+
 function bind() {
   $("#tabs").addEventListener("click", (e) => {
     const btn = e.target.closest(".tab");
     if (!btn) return;
     state.filter = btn.dataset.cat;
     render();
+  });
+  $("#grid").addEventListener("click", (e) => {
+    const a = e.target.closest ? e.target.closest("a.cta[href]") : null;
+    if (a) trackCoupangClick(a);
   });
 }
 
