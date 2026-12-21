@@ -32,14 +32,26 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "partnerId": "AF1680101",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
-    { "id": "all", "label": "전체" },
-    { "id": "living", "label": "생활·주방" },
-    { "id": "beauty", "label": "뷰티" },
-    { "id": "digital", "label": "디지털" }
+    {
+      "id": "all",
+      "label": "전체"
+    },
+    {
+      "id": "living",
+      "label": "생활·주방"
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티"
+    },
+    {
+      "id": "digital",
+      "label": "디지털"
+    }
   ],
   "items": [
     {
@@ -133,8 +145,16 @@
       "note": "6,500Pa 강력 흡입 · 430g 초경량 · 핸디+스틱 2in1 · C타입 충전",
       "link": "https://link.coupang.com/a/jzOdRkPWRE",
       "links": [
-        { "label": "화이트", "link": "https://link.coupang.com/a/jzOdRkPWRE", "swatch": "white" },
-        { "label": "블랙", "link": "https://link.coupang.com/a/jzOeooF25Z", "swatch": "black" }
+        {
+          "label": "화이트",
+          "link": "https://link.coupang.com/a/jzOdRkPWRE",
+          "swatch": "white"
+        },
+        {
+          "label": "블랙",
+          "link": "https://link.coupang.com/a/jzOeooF25Z",
+          "swatch": "black"
+        }
       ]
     },
     {
@@ -175,6 +195,19 @@
       "discount": null,
       "note": "720p 네이티브 · 약 200안시 · 180° 회전 헤드 · 자동 키스톤 · 안드로이드 내장 · 로켓배송 무료배송",
       "link": "https://link.coupang.com/a/jBS0YMKdqu"
+    },
+    {
+      "id": "living-013",
+      "status": "live",
+      "category": "living",
+      "title": "달나라 롤러페인트 · 화이트 200g 1개",
+      "image": "assets/prod_dalnara_rollerpaint.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "정가 14,900원 → 쿠폰가 11,900원 · 로켓배송 무료배송 · 일체형 롤러+사포+마스킹테이프 구성 · 노루페인트 원료",
+      "link": "https://link.coupang.com/a/jESxxVAodo"
     },
     {
       "id": "slot-digital",
