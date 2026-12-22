@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "partnerId": "AF1680101",
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -208,6 +208,45 @@
       "discount": null,
       "note": "일체형 롤러+사포+마스킹테이프 구성 · 노루페인트 원료",
       "link": "https://link.coupang.com/a/jESxxVAodo"
+    },
+    {
+      "id": "living-016",
+      "status": "live",
+      "category": "living",
+      "title": "아스토니쉬 뉴 기름때 제거 클리너 · 750ml 1개",
+      "image": "assets/prod_astonish_grease_cleaner.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "주방 기름때에 그대로 뿌리고 · 스르르 녹아내려요 · 750ml 1개",
+      "link": "https://link.coupang.com/a/jGGL1TcmAK"
+    },
+    {
+      "id": "living-015",
+      "status": "live",
+      "category": "living",
+      "title": "라티티 앵글 핏 브러시 · 3개 구성",
+      "image": "assets/prod_latiti_anglefit_brush.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "삼각 헤드로 수전·틈새 물때까지 쓱싹 · 각도 조절 핸들 · 3개 구성",
+      "link": "https://link.coupang.com/a/jGGJAqsPAG"
+    },
+    {
+      "id": "living-014",
+      "status": "live",
+      "category": "living",
+      "title": "디클 원샷스핀 무선 전동 욕실 청소솔 · 브러시 7종 + 보관용 걸이 세트",
+      "image": "assets/prod_dicle_oneshot_spin.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "무선 충전식 · 브러시 7종 교체 · 변기·벽·배수구까지 쓱싹",
+      "link": "https://link.coupang.com/a/jGGHdA7fjw"
     },
     {
       "id": "slot-digital",
