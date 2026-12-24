@@ -144,9 +144,35 @@
   .tabs-sticky{
     position:sticky;top:56px;z-index:15;
     margin-top:18px;
-    background:linear-gradient(#fff 62%,rgba(255,255,255,0));
+    background:linear-gradient(#fff calc(100% - 14px),rgba(255,255,255,0));
     padding:2px 0 10px;
   }
+  .search{
+    position:relative;display:flex;align-items:center;gap:8px;
+    height:42px;margin-bottom:9px;padding:0 8px 0 13px;
+    background:#fff;
+    border:1px solid var(--line-strong);
+    border-radius:999px;
+    transition:border-color .16s ease,box-shadow .16s ease;
+  }
+  @media (min-width:640px){ .search{max-width:420px} }
+  .search:focus-within{border-color:var(--ink);box-shadow:0 0 0 3px rgba(255,210,76,.42)}
+  .search__icon{width:16px;height:16px;flex:0 0 auto;color:var(--muted)}
+  .search__input{
+    flex:1 1 auto;min-width:0;height:100%;border:0;outline:0;background:transparent;
+    font:inherit;font-size:14px;font-weight:600;letter-spacing:-0.01em;color:var(--ink);
+    -webkit-appearance:none;appearance:none;
+  }
+  .search__input::placeholder{color:#A79AA2;font-weight:500}
+  .search__input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+  .search__clear{
+    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;border:0;border-radius:50%;
+    background:var(--bg-sink);color:var(--ink-2);
+    font-size:16px;line-height:1;cursor:pointer;
+  }
+  .search__clear:hover{background:var(--line)}
+  .search__clear[hidden]{display:none}
   .tabs{
     display:flex;gap:8px;
     overflow-x:auto;
@@ -234,18 +260,42 @@
   }
   .pending-inner svg{width:28px;height:28px;opacity:.9}
   .pending-inner b{font-size:10.5px;font-weight:700;letter-spacing:-0.01em;color:#A9A29A}
-  .card__badge{
-    position:absolute;left:10px;top:10px;
-    display:inline-flex;align-items:center;gap:5px;
-    height:22px;padding:0 8px;
+  .card__badges{
+    position:absolute;left:9px;top:9px;z-index:2;
+    display:flex;flex-wrap:wrap;align-items:center;gap:5px;
+    max-width:calc(100% - 18px);
+    pointer-events:none;
+  }
+  .card__num{
+    display:inline-flex;align-items:baseline;
+    height:24px;padding:0 7px 0 8px;
     border-radius:7px;
-    background:rgba(255,255,255,.92);
+    background:var(--honey);
+    border:1px solid var(--honey-deep);
+    color:var(--ink);
+    font-size:12.5px;font-weight:800;line-height:22px;
+    letter-spacing:-0.02em;
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+    box-shadow:0 3px 8px -3px rgba(46,22,43,.35);
+  }
+  .card__num small{font-size:10px;font-weight:800;margin-left:1px;letter-spacing:-0.04em}
+  .card__badge{
+    display:inline-flex;align-items:center;gap:5px;
+    height:24px;padding:0 8px;
+    border-radius:7px;
+    background:rgba(255,255,255,.94);
     border:1px solid var(--line);
-    font-size:10px;font-weight:800;letter-spacing:.02em;
+    font-size:10.5px;font-weight:800;letter-spacing:.02em;
     color:var(--ink-2);
     -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
   }
   .card__badge--soon{background:var(--accent-soft);border-color:#FFE08A;color:var(--ink-2);text-transform:uppercase;letter-spacing:.08em}
+  @media (max-width:359px){
+    .card__badges{left:7px;top:7px;gap:4px}
+    .card__num{height:22px;padding:0 6px 0 7px;line-height:20px;font-size:11.5px}
+    .card__badge{height:22px;padding:0 6px;font-size:9.5px}
+  }
   .card__body{
     display:flex;flex-direction:column;flex:1 1 auto;
     gap:8px;
@@ -428,6 +478,11 @@
 
   <div class="tabs-sticky">
     <div class="wrap">
+      <div class="search" role="search">
+        <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input class="search__input" id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="번호·이름 검색  예: 20 또는 정샘물" aria-label="상품 번호 또는 이름 검색" />
+        <button class="search__clear" id="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
+      </div>
       <div class="tabs" id="tabs" role="group" aria-label="카테고리 필터"></div>
     </div>
   </div>
@@ -530,12 +585,38 @@ const ICONS = {
 const LABELS = { living: "생활·주방", beauty: "뷰티", digital: "디지털" };
 const won = new Intl.NumberFormat("ko-KR");
 
-let state = { data: FALLBACK, filter: "all" };
+let state = { data: FALLBACK, filter: "all", query: "" };
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s == null ? "" : s)
   .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
   .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+// 상품 번호: id 끝 숫자 (beauty-020 → 20, living-001 → 1). 숫자가 없으면 null
+function itemNumber(item) {
+  const m = String((item && item.id) || "").match(/(\d+)\s*$/);
+  return m ? parseInt(m[1], 10) : null;
+}
+
+// 검색어가 번호만 입력된 경우(20 · 20번 · #20 · no.20)면 숫자로 해석
+function numberQuery(raw) {
+  const t = String(raw || "").trim().replace(/^#\s*/, "").replace(/^no\.?\s*/i, "");
+  const m = t.match(/^(\d+)\s*번?$/);
+  return m ? parseInt(m[1], 10) : null;
+}
+
+function matchesQuery(item, raw) {
+  const q = String(raw || "").trim().toLowerCase().replace(/\s+/g, " ");
+  if (!q) return true;
+  const num = itemNumber(item);
+  const nq = numberQuery(raw);
+  if (nq != null) return num === nq;
+  const hay = [
+    num != null ? num + "번 " + num : "",
+    item.title || "", item.note || "", LABELS[item.category] || ""
+  ].join(" ").toLowerCase();
+  return q.split(" ").every((tok) => hay.indexOf(tok) !== -1);
+}
 
 // 카드가 "live"로 그려지는지 (cardHTML의 live 판정과 같은 규칙)
 function isLiveItem(item) {
@@ -565,13 +646,20 @@ function prettyDate(value) {
 
 function renderTabs() {
   const cats = state.data.categories || FALLBACK.categories;
+  const searching = !!state.query.trim();
   const tabs = cats.map((c) => {
     const n = itemsOf(c.id).length;
     return '<button class="tab" type="button" role="button" data-cat="' + esc(c.id) + '"'
-      + ' aria-pressed="' + (state.filter === c.id ? "true" : "false") + '">'
+      + ' aria-pressed="' + (!searching && state.filter === c.id ? "true" : "false") + '">'
       + esc(c.label) + '<span class="tab__count">' + n + "</span></button>";
   }).join("");
   $("#tabs").innerHTML = tabs;
+}
+
+function numberBadgeHTML(item) {
+  const n = itemNumber(item);
+  if (n == null) return "";
+  return '<span class="card__num" aria-label="상품 번호 ' + n + '번">' + n + '<small>번</small></span>';
 }
 
 function cardHTML(item, index) {
@@ -584,9 +672,10 @@ function cardHTML(item, index) {
   const icon = ICONS[item.category] || ICONS.living;
 
   // 썸네일: 이미지가 있으면 상품 사진, 없으면 카테고리 라인 아이콘
+  // 좌상단 배지: [20번](노란 번호 배지) + [뷰티](카테고리)
   const badge = live
-    ? '<span class="card__badge">' + esc(cat) + "</span>"
-    : '<span class="card__badge card__badge--soon">Coming soon</span>';
+    ? '<div class="card__badges">' + numberBadgeHTML(item) + '<span class="card__badge">' + esc(cat) + "</span></div>"
+    : '<div class="card__badges"><span class="card__badge card__badge--soon">Coming soon</span></div>';
   const media = '<div class="card__media' + (item.image ? "" : " card__media--pending") + '">' + badge
     + (item.image
       ? '<img src="' + esc(item.image) + '" alt="' + esc(item.title) + '" loading="' + (index < 4 ? "eager" : "lazy") + '" decoding="async" />'
@@ -641,14 +730,27 @@ function cardHTML(item, index) {
 
 function render() {
   renderTabs();
-  const list = itemsOf(state.filter);
+  const q = state.query.trim();
+  // 검색 중에는 카테고리 구분 없이 전체에서 찾는다 (탭을 누르면 검색이 해제됨)
+  let list = itemsOf(q ? "all" : state.filter);
+  if (q) list = list.filter((it) => matchesQuery(it, q));
   const grid = $("#grid");
   grid.innerHTML = list.length
     ? list.map(cardHTML).join("")
-    : '<div class="empty"><b>아직 준비된 특가가 없어요</b>다른 카테고리를 눌러 보세요.</div>';
+    : (q
+      ? '<div class="empty"><b>검색 결과가 없어요</b>번호(예: 20번)나 상품명을 다시 확인해 보세요.</div>'
+      : '<div class="empty"><b>아직 준비된 특가가 없어요</b>다른 카테고리를 눌러 보세요.</div>');
   $("#item-count").textContent = list.length;
   const cat = (state.data.categories || FALLBACK.categories).find((c) => c.id === state.filter);
-  $("#filter-label").textContent = cat ? cat.label : "전체";
+  $("#filter-label").textContent = q ? "‘" + q + "’ 검색 결과" : (cat ? cat.label : "전체");
+}
+
+function clearSearch() {
+  state.query = "";
+  const input = $("#search");
+  if (input) input.value = "";
+  const btn = $("#search-clear");
+  if (btn) btn.hidden = true;
 }
 
 // GA4 상품 클릭 추적: 쿠팡 파트너스 링크(a.cta)를 누르면 coupang_click 이벤트를 보낸다.
@@ -672,8 +774,22 @@ function bind() {
     const btn = e.target.closest(".tab");
     if (!btn) return;
     state.filter = btn.dataset.cat;
+    if (state.query) clearSearch();
     render();
   });
+  const searchInput = $("#search");
+  const clearBtn = $("#search-clear");
+  if (searchInput) {
+    searchInput.addEventListener("input", () => {
+      state.query = searchInput.value;
+      clearBtn.hidden = !state.query;
+      render();
+    });
+    searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && state.query) { clearSearch(); render(); }
+    });
+    clearBtn.addEventListener("click", () => { clearSearch(); render(); searchInput.focus(); });
+  }
   $("#grid").addEventListener("click", (e) => {
     const a = e.target.closest ? e.target.closest("a.cta[href]") : null;
     if (a) trackCoupangClick(a);
@@ -692,6 +808,11 @@ async function boot() {
   }
   const at = state.data.updatedAt;
   $("#updated-at").textContent = prettyDate(at) + " 업데이트";
+  // 열기 전 검색어가 주소에 있었으면 이어서 보여 준다 (예: ?q=20)
+  try {
+    const q0 = new URLSearchParams(location.search).get("q");
+    if (q0) { state.query = q0; $("#search").value = q0; $("#search-clear").hidden = false; }
+  } catch (err) {}
   render();
   bind();
 }
