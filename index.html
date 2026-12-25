@@ -694,7 +694,7 @@
 /* ─────────────────────────────────────────────────────────────
    꿀픽박스 · 영상 속 꿀픽
    상품은 items.json 하나만 수정하면 됩니다. (이 파일은 손대지 않아도 됨)
-   새 상품은 items.json의 items 배열 맨 끝에 추가하면 페이지 맨 위(최신순)에 표시됩니다.
+   새 상품은 번호가 가장 높으면 페이지 맨 위에 자동 표시됩니다.
 
    items.json 안의 상품 한 칸 형식:
    {
@@ -796,13 +796,12 @@ function isLiveItem(item) {
   return links.length > 0;
 }
 
-// 최신순 정렬: items.json에는 새 상품을 배열 맨 끝에 추가한다(오래된 상품 → 최신 상품).
-// 화면에는 최신 상품이 맨 위에 오도록 live 상품을 뒤에서부터(역순으로) 그리고,
+// 상품 고유 번호 내림차순: 데이터 배열 위치와 관계없이 높은 번호부터 표시하고,
 // 준비 중인 카드는 링크가 연결될 때까지 화면과 상품 수에서 제외한다.
 function itemsOf(category) {
   const all = (state.data.items || []);
   const inCat = category === "all" ? all : all.filter((it) => it.category === category);
-  return inCat.filter(isLiveItem).reverse();
+  return inCat.filter(isLiveItem).sort((a, b) => (itemNumber(b) ?? -1) - (itemNumber(a) ?? -1));
 }
 
 function prettyDate(value) {
