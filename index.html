@@ -613,6 +613,10 @@
     .card__media{aspect-ratio:1;background:#fff}
     .card__body{padding:0 4px 4px}
   }
+  /* Keep the header airy without a separate hero box. */
+  .hero__panel{background:transparent;border:0;border-radius:0;padding:5px 0 2px}
+  .hero__title{margin:0}
+  @media(min-width:960px){.hero__panel{padding:6px 0 3px}}
 </style>
 </head>
 <body>
@@ -632,7 +636,6 @@
   <section class="wrap hero" aria-labelledby="hero-title">
     <div class="hero__panel">
       <h1 class="hero__title" id="hero-title">영상 속 꿀픽, 여기서 찾아보세요<span class="hero__period">.</span></h1>
-      <p class="hero__lead">영상 속 번호나 상품명으로 바로 검색하세요.</p>
     </div>
   </section>
 
