@@ -11,21 +11,21 @@
   gtag('js', new Date());
   gtag('config', 'G-L3ZM4MTT96');
 </script>
-<title>꿀픽박스 · 오늘의 마감임박 특가</title>
-<meta name="description" content="꿀픽박스가 직접 써보고 고른 생활·뷰티 꿀템 특가 모음. 지금 특가로 올라온 상품만 골라 담았습니다." />
+<title>꿀픽박스 · 영상 속 꿀픽</title>
+<meta name="description" content="꿀픽박스 영상에 소개된 생활·주방·뷰티·디지털 추천템을 번호와 상품명으로 찾을 수 있어요." />
 <meta name="theme-color" content="#FFD24C" />
 <meta name="robots" content="all" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="꿀픽박스" />
-<meta property="og:title" content="꿀픽박스 · 오늘의 마감임박 특가" />
-<meta property="og:description" content="꿀픽박스가 직접 써보고 고른 생활·뷰티 꿀템 특가 모음" />
+<meta property="og:title" content="꿀픽박스 · 영상 속 꿀픽" />
+<meta property="og:description" content="꿀픽박스 영상에 소개된 생활·주방·뷰티·디지털 추천템" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:url" content="https://kkulpick-kr.github.io/" />
-<meta property="og:image" content="https://kkulpick-kr.github.io/assets/og_kkulpick.jpg?v=20261222" />
+<meta property="og:image" content="https://kkulpick-kr.github.io/assets/og_kkulpick.jpg?v=20261225" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23FFD24C'/%3E%3Cpath d='M32 13c7.2 8.2 12.6 14.2 12.6 21.1A12.6 12.6 0 1 1 19.4 34C19.4 27.1 24.8 21.1 32 13Z' fill='%232E162B'/%3E%3C/svg%3E" />
 <!--
-  꿀픽박스 · 오늘의 마감임박 특가
+  꿀픽박스 · 영상 속 꿀픽
   - 상품 데이터: items.json (이 파일만 고치면 페이지에 바로 반영됩니다)
   - 링크는 반드시 link.coupang.com 파트너스 링크만 넣습니다. (임의/테스트 링크 금지)
 -->
@@ -446,6 +446,173 @@
     *{transition:none!important;animation:none!important}
     .card:hover{transform:none}
   }
+
+  /* Link hub · 2026-12-25 compact product-list design */
+  :root{--ink:#29201D;--ink-2:#403735;--muted:#79726F;--line:#ECE8E4;--line-strong:#DDD7D2;--accent:#29201D;--accent-press:#171211;--honey:#FFD24C;--radius:15px;--bg-soft:#FAF9F7}
+  body{font-family:"Pretendard","Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;letter-spacing:-.025em}
+  .site-header__inner{height:58px}.brand__logo{height:29px}.brand__tag{font-size:12px}
+  .hero{padding-top:14px;padding-bottom:0}
+  .hero__panel{background:#FFF6D8;border-radius:16px;padding:19px 17px 19px}
+  .hero__eyebrow{background:none;border:0;border-radius:0;padding:0;margin:0 0 7px;letter-spacing:-.01em;font-size:11px;color:#756139;font-weight:700}
+  .hero__dot{width:7px;height:7px;background:#F2B705;border-radius:100%;display:inline-block}
+  .hero__title{font-size:clamp(24px,6.3vw,35px);line-height:1.25;letter-spacing:-.055em;font-weight:800}
+  .hero__period{color:#BD8700}
+  .hero__lead{font-size:12.5px;line-height:1.5;margin:7px 0 0;max-width:none;color:#68604C}
+  .hero__meta{font-size:10.5px;gap:4px 7px;margin:8px 2px 0;color:var(--muted)}
+  .tabs-sticky{top:58px;margin-top:12px;padding:3px 0 10px;background:#fff}
+  .search{height:46px;border:1px solid #DDDBD7;border-radius:12px;background:#F8F8F7;margin-bottom:9px}
+  .search__input{font-size:14px;font-weight:500}
+  .search__input::placeholder{color:#908A86;font-size:13px}
+  .tabs{gap:6px}.tab{height:34px;padding:0 11px;gap:4px;font-size:12px;border-color:#E8E5E2}
+  .tab__count{font-size:10px}
+  .section-head{padding:9px 0 11px}.section-head h2{font-size:16px}
+  .section-head h2 span{margin-left:3px;color:#8A817C;font-size:13px}
+  .section-head p{font-size:11px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:9px}
+  .card{flex-direction:row;align-items:center;gap:12px;padding:11px;border:1px solid #E8E4DF;border-radius:14px;min-height:136px;box-shadow:0 1px 2px #20120704}
+  .card:hover{transform:none;box-shadow:0 4px 12px #20120709}
+  .card__media{width:102px;flex:0 0 102px;aspect-ratio:1;border:1px solid #F0ECE8;border-radius:10px;background:#fff}
+  .card__media img{object-fit:contain}
+  .card__body{min-width:0;padding:0;gap:5px;justify-content:flex-start}
+  .card__meta{display:flex;align-items:center;gap:6px;min-height:23px}
+  .card__badges{position:static;max-width:none;gap:7px;pointer-events:auto;flex-wrap:nowrap}
+  .card__num{height:23px;line-height:21px;font-size:13px;padding:0 7px;border:0;border-radius:6px;box-shadow:none;background:#FFD24C;color:#29201D}
+  .card__num small{font-size:11px;margin-left:2px}
+  .card__badge{background:none;border:0;padding:0;font-size:11px;font-weight:600;height:auto;letter-spacing:-.02em;backdrop-filter:none;color:#79726F}
+  .seller{font-size:11px;font-weight:500;color:#79726F}.seller::before{content:"·";margin-right:5px}
+  .card__title{font-size:15px;font-weight:700;line-height:1.38;letter-spacing:-.035em;display:block;overflow:visible;word-break:keep-all;overflow-wrap:anywhere}
+  .cta{margin-top:3px;width:fit-content;min-height:34px;height:auto;padding:7px 11px;border-radius:8px;font-size:12px;background:#29201D;color:#fff;line-height:1.2;gap:9px}
+  .cta svg{width:13px;height:13px}.cta-row{display:flex;gap:6px;margin-top:3px;flex-wrap:wrap}
+  .cta-row .cta{font-size:12px;min-width:60px;min-height:34px;padding:7px 9px}
+  .cta--pending{color:#79726F;background:#F5F3F1;min-height:34px;box-shadow:none;border:0}
+  .card--pending .card__badge{background:none}.card--pending .card__title{font-size:14px;color:#79726F}
+  .site-footer{margin-top:24px}
+  @media(max-width:359px){.wrap{padding:0 12px}.hero__panel{padding:15px}.card{gap:9px;padding:9px}.card__media{width:83px;flex-basis:83px}.card__title{font-size:14px}.tab{padding:0 9px}}
+  @media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hero__panel{padding:25px 24px}.hero__lead{font-size:15px}.card{padding:13px}.card__media{width:110px;flex-basis:110px}.card__title{font-size:15px}.hero__meta{font-size:12px}}
+  @media(min-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.hero__panel{padding:26px 28px}.card__media{width:128px;flex-basis:128px}.card{min-height:156px}.card__title{font-size:16px}.cta{min-height:38px}}
+
+  /* Compact header: prioritize the product list on mobile */
+  .site-header__inner{height:48px}
+  .brand__logo{height:25px}
+  .brand__tag{font-size:11px}
+  .hero{padding-top:9px}
+  .hero__panel{padding:12px 13px;border-radius:11px;background:#FFF6D8}
+  .hero__title{font-size:clamp(17px,4.6vw,26px);line-height:1.3;letter-spacing:-.055em;margin:0}
+  .hero__lead{font-size:12px;line-height:1.4;margin:4px 0 0}
+  .tabs-sticky{top:48px;margin-top:9px;padding:0 0 6px}
+  .search{height:43px;margin-bottom:7px}
+  .tabs{gap:6px;padding-bottom:1px}
+  .tab{height:33px}
+  .section-head{padding:5px 0 8px}
+  .grid{gap:8px}
+  .card{min-height:119px;padding:9px;gap:11px}
+  .card__media{width:94px;flex-basis:94px}
+  .card__title{font-size:14px;line-height:1.36}
+  .card__body{gap:4px}
+  .card__meta{min-height:21px}
+  .card__num{height:21px;line-height:21px;font-size:12px}
+  .cta,.cta-row .cta{min-height:33px;padding:7px 10px;margin-top:1px}
+  .site-footer .hero__meta{margin:0 0 13px;font-size:11px}
+  @media(max-width:359px){.hero__title{font-size:16px}.hero__lead{font-size:11px}.card{gap:8px}.card__media{width:80px;flex-basis:80px}.card__title{font-size:13.5px}}
+  @media(min-width:640px){.hero__panel{padding:18px 20px}.hero__title{font-size:24px}.hero__lead{font-size:13px}.card{min-height:140px;padding:12px;gap:14px}.card__media{width:110px;flex-basis:110px}.card__title{font-size:15px}}
+  @media(min-width:960px){.card{min-height:150px}.card__media{width:120px;flex-basis:120px}.card__title{font-size:16px}}
+
+  /* Full-width navigation tabs, clear active underline */
+  .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-bottom:1px solid #E6E2DF;padding:0;overflow:visible}
+  .tab{width:100%;height:40px;justify-content:center;gap:5px;padding:0 4px;background:transparent;border:0;border-radius:0;position:relative;font-size:13px;font-weight:600;color:#807871;white-space:nowrap}
+  .tab:hover{transform:none;color:#29201D}
+  .tab[aria-pressed="true"]{background:transparent;color:#29201D;font-weight:800;border:0}
+  .tab[aria-pressed="true"]::after{content:"";position:absolute;left:4px;right:4px;bottom:-1px;height:3px;border-radius:2px 2px 0 0;background:#F4B900}
+  .tab__count{font-size:10px;color:#9A928B;font-weight:600}
+  .tab[aria-pressed="true"] .tab__count{color:#29201D;background:#FFE28A;border-radius:999px;padding:1px 5px;font-weight:800;line-height:1.5}
+  .section-head{padding-top:7px}
+  @media(max-width:359px){.tab{font-size:11.5px;gap:4px;padding:0 2px}.tab__count{font-size:10px}.tab[aria-pressed="true"] .tab__count{padding:1px 4px}}
+  @media(min-width:640px){.tabs{max-width:480px}.tab{height:42px;gap:7px;font-size:14px}.tab__count{font-size:11px}}
+
+  /* Desktop: compact shared header, four image-first product cards */
+  @media(min-width:960px){
+    :root{--maxw:1220px}
+    .hero__panel{display:flex;align-items:baseline;gap:18px;padding:15px 20px;border-radius:13px}
+    .hero__title{font-size:26px;white-space:nowrap}
+    .hero__lead{margin:0;font-size:14px}
+    .tabs-sticky{margin-top:12px;padding:0 0 8px}
+    .tabs-sticky>.wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .tabs{order:0;max-width:540px;flex:1 1 520px}
+    .search{order:1;flex:0 1 360px;margin:0;max-width:360px;height:42px}
+    .section-head{padding:10px 0 12px}
+    .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .card{flex-direction:column;align-items:stretch;padding:10px;gap:10px;min-height:0;overflow:hidden}
+    .card__media{width:100%;flex:0 0 auto;aspect-ratio:4/3;border-radius:9px;background:#fff;min-width:0;min-height:0}
+    .card__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+    .card__body{padding:0 3px 3px;gap:7px;flex:1 1 auto;justify-content:flex-start}
+    .card__title{font-size:15px;line-height:1.38;min-height:42px}
+    .card__meta{min-height:24px}
+    .cta{margin-top:auto;min-height:37px;width:100%;justify-content:space-between;padding:8px 12px}
+    .cta-row{margin-top:auto;flex-wrap:nowrap}
+    .cta-row .cta{flex:1 1 0;min-width:0;justify-content:center;margin-top:0}
+    .cta--pending{justify-content:center}
+  }
+
+  /* Refined storefront finish: preserve compact mobile layout */
+  :root{--line:#EDEAE5;--line-strong:#DAD5CE;--ink:#282421;--ink-2:#4A433D;--muted:#827B74;--bg-soft:#F8F7F4}
+  body{background:#FCFBF9}
+  .site-header{background:#FCFBF9;border-bottom:1px solid #EDEAE5}
+  .hero__panel{background:#FFF5D7;border:1px solid #F6EBC8;border-radius:14px}
+  .hero__title{font-weight:800;letter-spacing:-.04em}
+  .hero__lead{color:#6C6251}
+  .tabs-sticky{background:#FCFBF9}
+  .search{background:#fff;border-color:#E6E1DB;border-radius:12px}
+  .tabs{border-color:#E9E4DE}
+  .tab[aria-pressed="true"]::after{height:3px;background:#F3BE28;left:8px;right:8px}
+  .tab[aria-pressed="true"] .tab__count{background:#FFE7A2}
+  .card{border-color:#EDE9E2;border-radius:14px;box-shadow:0 2px 7px #3B2F2204}
+  .card__media{border:0;background:#F8F7F4;border-radius:10px}
+  .card__meta{gap:6px}
+  .card__num{background:#FFDF76;color:#342B19;border-radius:6px;font-weight:800}
+  .card__title{font-weight:650;letter-spacing:-.025em;line-height:1.42}
+  .cta{background:#29201D;color:#fff;min-height:33px;border:1px solid #29201D;border-radius:8px;font-weight:700}
+  .cta:hover{background:#42342F;color:#fff;border-color:#42342F}
+  .cta svg{width:13px;height:13px}
+  .cta--pending{background:#F5F3F1;color:#79726F;border-color:#F0ECE7}
+  .cta--variant .swatch{border-color:rgba(255,255,255,.65)}
+  .site-footer{background:#FCFBF9}
+  @media(min-width:960px){
+    :root{--maxw:1220px}
+    .site-header__inner{height:54px}
+    .brand__logo{height:29px}
+    .brand__tag{font-size:12px}
+    .header-meta{display:none}
+    .hero{padding-top:10px}
+    .hero__panel{padding:17px 20px;gap:16px}
+    .hero__lead{font-size:13.5px}
+    .tabs-sticky{top:54px;margin-top:11px}
+    .tabs{max-width:540px}
+    .section-head{padding:10px 0 12px}
+    .grid{gap:16px}
+    .card{padding:10px;gap:12px;box-shadow:0 2px 8px #30231A05;transition:transform .18s ease,box-shadow .18s ease}
+    .card:hover{transform:translateY(-2px);box-shadow:0 8px 24px #30231A0D}
+    .card__media{aspect-ratio:6/5;background:#FAF9F7}
+    .card__body{padding:0 5px 4px;gap:8px}
+    .card__title{font-size:15.5px;min-height:44px;font-weight:650}
+    .card__meta{min-height:22px}
+    .cta{min-height:38px;justify-content:space-between;font-size:13px;padding:8px 13px}
+    .cta-row .cta{justify-content:center}
+  }
+
+  /* Clear separation between individual products */
+  body,.tabs-sticky,.site-footer{background:#F5F3EF}
+  .site-header{background:#fff;border-bottom:1px solid #E3DED6}
+  .grid{gap:11px}
+  .card{background:#fff;border:1px solid #DED9D1;box-shadow:0 2px 5px #3B2F2209}
+  .card__media{background:#fff;border:1px solid #EFECE6}
+  .card__title{color:#282421}
+  @media(min-width:640px){.grid{gap:14px}}
+  @media(min-width:960px){
+    .grid{gap:18px}
+    .card{padding:11px;border-radius:14px;box-shadow:0 3px 8px #3B2F2209}
+    .card__media{aspect-ratio:1;background:#fff}
+    .card__body{padding:0 4px 4px}
+  }
 </style>
 </head>
 <body>
@@ -463,24 +630,17 @@
 
 <main>
   <section class="wrap hero" aria-labelledby="hero-title">
-    <p class="hero__eyebrow">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11 2.6c3.9 4.4 6.8 7.7 6.8 11.4a6.8 6.8 0 1 1-13.6 0c0-3.7 2.9-7 6.8-11.4Z" fill="currentColor"/></svg>
-      꿀픽박스 추천템
-    </p>
-    <h1 class="hero__title" id="hero-title">오늘 안에 끝나는<br /><em>마감임박 특가</em>만 골랐어요</h1>
-    <p class="hero__lead">꿀픽박스가 직접 써보고 고른 생활·뷰티 꿀템 특가 모음</p>
-    <p class="hero__meta">
-      <span id="updated-at">업데이트 확인 중…</span>
-      <span class="sep" aria-hidden="true">·</span>
-      <span>가격·재고는 실시간으로 바뀝니다</span>
-    </p>
+    <div class="hero__panel">
+      <h1 class="hero__title" id="hero-title">영상 속 꿀픽, 여기서 찾아보세요<span class="hero__period">.</span></h1>
+      <p class="hero__lead">영상 속 번호나 상품명으로 바로 검색하세요.</p>
+    </div>
   </section>
 
   <div class="tabs-sticky">
     <div class="wrap">
       <div class="search" role="search">
         <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
-        <input class="search__input" id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="번호·이름 검색  예: 20 또는 정샘물" aria-label="상품 번호 또는 이름 검색" />
+        <input class="search__input" id="search" type="search" enterkeyhint="search" autocomplete="off" placeholder="상품 번호 또는 이름 검색" aria-label="상품 번호 또는 이름 검색" />
         <button class="search__clear" id="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
       </div>
       <div class="tabs" id="tabs" role="group" aria-label="카테고리 필터"></div>
@@ -489,7 +649,7 @@
 
   <section class="wrap" aria-labelledby="list-title">
     <div class="section-head">
-      <h2 id="list-title">오늘의 특가 <span id="item-count">0</span></h2>
+      <h2 id="list-title">추천템 <span id="item-count">0</span></h2>
       <p id="filter-label">전체</p>
     </div>
     <div class="grid" id="grid" aria-live="polite"></div>
@@ -498,6 +658,11 @@
 
 <footer class="site-footer">
   <div class="wrap">
+    <p class="hero__meta">
+      <span id="updated-at">업데이트 확인 중…</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span>가격·재고는 실시간으로 바뀝니다</span>
+    </p>
     <div class="footer__brand">
       <img class="brand__logo" src="assets/logo_kkulpickbox.png" alt="꿀픽박스" width="88" height="23" />
       <span class="brand__tag">@kkulpick_box</span>
@@ -523,7 +688,7 @@
 
 <script>
 /* ─────────────────────────────────────────────────────────────
-   꿀픽박스 · 오늘의 마감임박 특가
+   꿀픽박스 · 영상 속 꿀픽
    상품은 items.json 하나만 수정하면 됩니다. (이 파일은 손대지 않아도 됨)
    새 상품은 items.json의 items 배열 맨 끝에 추가하면 페이지 맨 위(최신순)에 표시됩니다.
 
@@ -552,27 +717,27 @@ const FALLBACK = {
     { id: "digital", label: "디지털" }
   ],
   items: [
-    { id: "living-001", status: "live", category: "living", title: "멜리언스 무선 충전식 LED 보풀제거기 6중날", image: "assets/prod_meliens_bobul.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "무선 충전식 · 다이아몬드 6중날 · LED 표시창", link: "https://link.coupang.com/a/jyeSycN6L6" },
-    { id: "beauty-002", status: "live", category: "beauty", title: "바렌 양면 스테인레스 발각질제거기", image: "assets/prod_baren_footfile.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "304 스테인리스 양면 · 굵은 각질/미세 각질 케어 · 마른 발 바로 사용", link: "https://link.coupang.com/a/jypfyjezEO" },
-    { id: "living-003", status: "live", category: "living", title: "오아 듀얼 미스트맥스 무선 미니 가습기", image: "assets/prod_oa_dualmist_max.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "700ml 대용량 · 듀얼 분사 무선 · 통세척 초음파 가습기", link: "https://link.coupang.com/a/jypHapM2to" },
-    { id: "living-004", status: "live", category: "living", title: "홈플래닛 핸디형 스탠드 스팀다리미 MW-801", image: "assets/prod_homplanet_steamiron.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "15초 초고속 예열 · 핸디+스탠드 겸용 · 0.28L 대용량 물통", link: "https://link.coupang.com/a/jypNEk7NPU" },
+    { id: "living-001", status: "live", category: "living", title: "멜리언스 무선 충전식 LED 보풀제거기 6중날", image: "assets/prod_meliens_bobul.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "무선 충전식 · 다이아몬드 6중날 · LED 표시창", link: "https://link.coupang.com/a/jyeSycN6L6" },
+    { id: "beauty-002", status: "live", category: "beauty", title: "바렌 양면 스테인레스 발각질제거기", image: "assets/prod_baren_footfile.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "304 스테인리스 양면 · 굵은 각질/미세 각질 케어 · 마른 발 바로 사용", link: "https://link.coupang.com/a/jypfyjezEO" },
+    { id: "living-003", status: "live", category: "living", title: "오아 듀얼 미스트맥스 무선 미니 가습기", image: "assets/prod_oa_dualmist_max.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "700ml 대용량 · 듀얼 분사 무선 · 통세척 초음파 가습기", link: "https://link.coupang.com/a/jypHapM2to" },
+    { id: "living-004", status: "live", category: "living", title: "홈플래닛 핸디형 스탠드 스팀다리미 MW-801", image: "assets/prod_homplanet_steamiron.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "15초 초고속 예열 · 핸디+스탠드 겸용 · 0.28L 대용량 물통", link: "https://link.coupang.com/a/jypNEk7NPU" },
     { id: "living-005", status: "live", category: "living", title: "코멧 초강력 냉장고 자석 선반 2개입", image: "assets/prod_comet_magnet_shelf.jpg", price: 10990, priceText: "", originalPrice: 21500, discount: 48, note: "로켓배송 · 초강력 자석 부착 · 2개입", link: "https://link.coupang.com/a/jyy0CBMxJQ" },
-    { id: "living-006", status: "live", category: "living", title: "핫방 원터치 모던 난방텐트 2인용(퀸) · 모던 그레이 + 보관가방", image: "assets/prod_hotbang_tent.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "로켓배송 · 원터치 돔형 · 퀸 150×200cm · 보관가방 포함", link: "https://link.coupang.com/a/jyMLxubfUW" },
-    { id: "living-007", status: "live", category: "living", title: "바우아토 핸딕스 프로제트 무선 핸디 청소기 · 화이트/블랙", image: "assets/prod_bauato_handix_vac.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "6,500Pa 강력 흡입 · 430g 초경량 · 핸디+스틱 2in1 · C타입 충전", link: "https://link.coupang.com/a/jzOdRkPWRE", links: [{ label: "화이트", link: "https://link.coupang.com/a/jzOdRkPWRE", swatch: "white" }, { label: "블랙", link: "https://link.coupang.com/a/jzOeooF25Z", swatch: "black" }] },
-    { id: "living-009", status: "live", category: "living", title: "벨라쿠진 전동 와인 오프너 · 혼합색상 1세트", image: "assets/prod_bellacuzin_wine_opener.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "로켓배송 · 스테인리스+투명 PC · 받침대 겸용 호일커터 포함 · AA 건전지 4개 별매", link: "https://link.coupang.com/a/jzPdjjqXiC" },
-    { id: "living-011", status: "live", category: "living", title: "에어로스핀 자기부상 달 무드등 · 에어로스핀-달", image: "assets/prod_aerospin_moon_lamp.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "자기부상 360° 자유 회전 · 터치 3way LED · 달 지름 13cm · 배송비 3,000원 별도", link: "https://link.coupang.com/a/jBFc2MAj6a" },
-    { id: "digital-012", status: "live", category: "digital", title: "BIKASU 스마트 미니빔 HY300 · 빔프로젝터+스크린", image: "assets/prod_bikasu_hy300_projector.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "720p 네이티브 · 약 200안시 · 180° 회전 헤드 · 자동 키스톤 · 안드로이드 내장 · 로켓배송 무료배송", link: "https://link.coupang.com/a/jBS0YMKdqu" },
-    { id: "living-013", status: "live", category: "living", title: "달나라 롤러페인트 · 화이트 200g 1개", image: "assets/prod_dalnara_rollerpaint.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "일체형 롤러+사포+마스킹테이프 구성 · 노루페인트 원료", link: "https://link.coupang.com/a/jESxxVAodo" },
-    { id: "living-016", status: "live", category: "living", title: "아스토니쉬 뉴 기름때 제거 클리너 · 750ml 1개", image: "assets/prod_astonish_grease_cleaner.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "주방 기름때에 그대로 뿌리고 · 스르르 녹아내려요 · 750ml 1개", link: "https://link.coupang.com/a/jGGL1TcmAK" },
-    { id: "living-015", status: "live", category: "living", title: "라티티 앵글 핏 브러시 · 3개 구성", image: "assets/prod_latiti_anglefit_brush.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "삼각 헤드로 수전·틈새 물때까지 쓱싹 · 각도 조절 핸들 · 3개 구성", link: "https://link.coupang.com/a/jGGJAqsPAG" },
-    { id: "living-014", status: "live", category: "living", title: "디클 원샷스핀 무선 전동 욕실 청소솔 · 브러시 7종 세트", image: "assets/prod_dicle_oneshot_spin.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "무선 충전식 · 브러시 7종 + 보관용 걸이 세트 · 변기·벽·배수구까지", link: "https://link.coupang.com/a/jGGHdA7fjw" },
-    { id: "living-019", status: "live", category: "living", title: "레토 무선 테이블 무드등 · GLOWY-T · 화이트", image: "assets/prod_leto_glowy_t_mood_lamp.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "터치 한 번에 켜지는 무드등 · USB 충전식 · 전구 일체형", link: "https://link.coupang.com/a/jHZ5WnqTzU" },
-    { id: "living-018", status: "live", category: "living", title: "ROYAL BAGGER 3단 자석 지갑 · RFID 차폐 2063", image: "assets/prod_royal_bagger_3fold_wallet.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "카드칸 세 단에 RFID 차단 · 동전 지퍼칸까지 · 자석 개폐", link: "https://link.coupang.com/a/jHZ2ORd7Jc" },
-    { id: "living-017", status: "live", category: "living", title: "레토 자동 센서 스마트 쓰레기통 22L · LLT-A01", image: "assets/prod_leto_sensor_trash_22l.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "센서로 알아서 열리고 닫혀요 · 22L 대용량 · 냄새 차단 밀폐 뚜껑", link: "https://link.coupang.com/a/jHZ0Uw87hI" },
-    { id: "beauty-022", status: "live", category: "beauty", title: "예쓰안나 1초 원터치 노글루 속눈썹 · 대용량", image: "assets/prod_yeasanna_noglue_lash_large.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "별도 풀 없이 핀셋으로 속눈썹 라인에 붙여요 · #01 썬플라워(블랙) · 대용량", link: "https://link.coupang.com/a/jIxroITv5M" },
-    { id: "beauty-021", status: "live", category: "beauty", title: "피카소 FB11 스파츌라 브러쉬 · 혼합색상 1개", image: "assets/prod_piccasso_fb11_spatula_brush.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "스파츌라 브러쉬로 코 옆까지 고르게 펴 발라요 · 얇은 스파츌라 헤드 · 단품", link: "https://link.coupang.com/a/jIxprc3fEG" },
-    { id: "beauty-020", status: "live", category: "beauty", title: "정샘물 에센셜 스킨 누더 리커버 BB · 라벤더", image: "assets/prod_jsm_recover_bb_lavender.jpg", price: null, priceText: "지금 특가 확인", originalPrice: null, discount: null, note: "라벤더색 크림이 펴 바를수록 피부색에 가까워져요 · 라벤더 + 물 크림 38ml", link: "https://link.coupang.com/a/jIxmKutanZ" },
-    { id: "slot-digital", status: "pending", category: "digital", title: "디지털·가젯 특가 자리", image: "", price: null, originalPrice: null, discount: null, note: "", link: "" }
+    { id: "living-006", status: "live", category: "living", title: "핫방 원터치 모던 난방텐트 2인용(퀸) · 모던 그레이 + 보관가방", image: "assets/prod_hotbang_tent.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "로켓배송 · 원터치 돔형 · 퀸 150×200cm · 보관가방 포함", link: "https://link.coupang.com/a/jyMLxubfUW" },
+    { id: "living-007", status: "live", category: "living", title: "바우아토 핸딕스 프로제트 무선 핸디 청소기 · 화이트/블랙", image: "assets/prod_bauato_handix_vac.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "6,500Pa 강력 흡입 · 430g 초경량 · 핸디+스틱 2in1 · C타입 충전", link: "https://link.coupang.com/a/jzOdRkPWRE", links: [{ label: "화이트", link: "https://link.coupang.com/a/jzOdRkPWRE", swatch: "white" }, { label: "블랙", link: "https://link.coupang.com/a/jzOeooF25Z", swatch: "black" }] },
+    { id: "living-009", status: "live", category: "living", title: "벨라쿠진 전동 와인 오프너 · 혼합색상 1세트", image: "assets/prod_bellacuzin_wine_opener.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "로켓배송 · 스테인리스+투명 PC · 받침대 겸용 호일커터 포함 · AA 건전지 4개 별매", link: "https://link.coupang.com/a/jzPdjjqXiC" },
+    { id: "living-011", status: "live", category: "living", title: "에어로스핀 자기부상 달 무드등 · 에어로스핀-달", image: "assets/prod_aerospin_moon_lamp.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "자기부상 360° 자유 회전 · 터치 3way LED · 달 지름 13cm · 배송비 3,000원 별도", link: "https://link.coupang.com/a/jBFc2MAj6a" },
+    { id: "digital-012", status: "live", category: "digital", title: "BIKASU 스마트 미니빔 HY300 · 빔프로젝터+스크린", image: "assets/prod_bikasu_hy300_projector.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "720p 네이티브 · 약 200안시 · 180° 회전 헤드 · 자동 키스톤 · 안드로이드 내장 · 로켓배송 무료배송", link: "https://link.coupang.com/a/jBS0YMKdqu" },
+    { id: "living-013", status: "live", category: "living", title: "달나라 롤러페인트 · 화이트 200g 1개", image: "assets/prod_dalnara_rollerpaint.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "일체형 롤러+사포+마스킹테이프 구성 · 노루페인트 원료", link: "https://link.coupang.com/a/jESxxVAodo" },
+    { id: "living-016", status: "live", category: "living", title: "아스토니쉬 뉴 기름때 제거 클리너 · 750ml 1개", image: "assets/prod_astonish_grease_cleaner.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "주방 기름때에 그대로 뿌리고 · 스르르 녹아내려요 · 750ml 1개", link: "https://link.coupang.com/a/jGGL1TcmAK" },
+    { id: "living-015", status: "live", category: "living", title: "라티티 앵글 핏 브러시 · 3개 구성", image: "assets/prod_latiti_anglefit_brush.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "삼각 헤드로 수전·틈새 물때까지 쓱싹 · 각도 조절 핸들 · 3개 구성", link: "https://link.coupang.com/a/jGGJAqsPAG" },
+    { id: "living-014", status: "live", category: "living", title: "디클 원샷스핀 무선 전동 욕실 청소솔 · 브러시 7종 세트", image: "assets/prod_dicle_oneshot_spin.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "무선 충전식 · 브러시 7종 + 보관용 걸이 세트 · 변기·벽·배수구까지", link: "https://link.coupang.com/a/jGGHdA7fjw" },
+    { id: "living-019", status: "live", category: "living", title: "레토 무선 테이블 무드등 · GLOWY-T · 화이트", image: "assets/prod_leto_glowy_t_mood_lamp.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "터치 한 번에 켜지는 무드등 · USB 충전식 · 전구 일체형", link: "https://link.coupang.com/a/jHZ5WnqTzU" },
+    { id: "living-018", status: "live", category: "living", title: "ROYAL BAGGER 3단 자석 지갑 · RFID 차폐 2063", image: "assets/prod_royal_bagger_3fold_wallet.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "카드칸 세 단에 RFID 차단 · 동전 지퍼칸까지 · 자석 개폐", link: "https://link.coupang.com/a/jHZ2ORd7Jc" },
+    { id: "living-017", status: "live", category: "living", title: "레토 자동 센서 스마트 쓰레기통 22L · LLT-A01", image: "assets/prod_leto_sensor_trash_22l.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "센서로 알아서 열리고 닫혀요 · 22L 대용량 · 냄새 차단 밀폐 뚜껑", link: "https://link.coupang.com/a/jHZ0Uw87hI" },
+    { id: "beauty-022", status: "live", category: "beauty", title: "예쓰안나 1초 원터치 노글루 속눈썹 · 대용량", image: "assets/prod_yeasanna_noglue_lash_large.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "별도 풀 없이 핀셋으로 속눈썹 라인에 붙여요 · #01 썬플라워(블랙) · 대용량", link: "https://link.coupang.com/a/jIxroITv5M" },
+    { id: "beauty-021", status: "live", category: "beauty", title: "피카소 FB11 스파츌라 브러쉬 · 혼합색상 1개", image: "assets/prod_piccasso_fb11_spatula_brush.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "스파츌라 브러쉬로 코 옆까지 고르게 펴 발라요 · 얇은 스파츌라 헤드 · 단품", link: "https://link.coupang.com/a/jIxprc3fEG" },
+    { id: "beauty-020", status: "live", category: "beauty", title: "정샘물 에센셜 스킨 누더 리커버 BB · 라벤더", image: "assets/prod_jsm_recover_bb_lavender.jpg", price: null, priceText: "판매처에서 확인", originalPrice: null, discount: null, note: "라벤더색 크림이 펴 바를수록 피부색에 가까워져요 · 라벤더 + 물 크림 38ml", link: "https://link.coupang.com/a/jIxmKutanZ" },
+    { id: "slot-digital", status: "pending", category: "digital", title: "디지털·가젯 추천템", image: "", price: null, originalPrice: null, discount: null, note: "", link: "" }
   ]
 };
 
@@ -601,7 +766,7 @@ function itemNumber(item) {
 // 검색어가 번호만 입력된 경우(20 · 20번 · #20 · no.20)면 숫자로 해석
 function numberQuery(raw) {
   const t = String(raw || "").trim().replace(/^#\s*/, "").replace(/^no\.?\s*/i, "");
-  const m = t.match(/^(\d+)\s*번?$/);
+  const m = t.match(/^(\d+)\s*(?:번)?$/);
   return m ? parseInt(m[1], 10) : null;
 }
 
@@ -676,7 +841,7 @@ function cardHTML(item, index) {
   const badge = live
     ? '<div class="card__badges">' + numberBadgeHTML(item) + '<span class="card__badge">' + esc(cat) + "</span></div>"
     : '<div class="card__badges"><span class="card__badge card__badge--soon">Coming soon</span></div>';
-  const media = '<div class="card__media' + (item.image ? "" : " card__media--pending") + '">' + badge
+  const media = '<div class="card__media' + (item.image ? "" : " card__media--pending") + '">'
     + (item.image
       ? '<img src="' + esc(item.image) + '" alt="' + esc(item.title) + '" loading="' + (index < 4 ? "eager" : "lazy") + '" decoding="async" />'
       : '<div class="pending-inner">' + icon + (live ? "" : "<b>상품 사진 준비 중</b>") + "</div>")
@@ -700,7 +865,7 @@ function cardHTML(item, index) {
 
   const note = item.note ? '<p class="card__note">' + esc(item.note) + "</p>" : "";
 
-  // 버튼: 연결됨 = 특가 보러 가기 / 준비 중 = 링크 연결 대기 중 (곧 오픈)
+  // 버튼: 연결됨 = 상품 보기 / 준비 중 = 링크 연결 대기 중 (곧 오픈)
   // 링크가 옵션별로 2개 이상이면 옵션 버튼을 나란히, 1개면 기존 단일 버튼
   const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>';
   let cta;
@@ -708,23 +873,23 @@ function cardHTML(item, index) {
     cta = '<div class="cta-row">' + links.map((v) =>
       '<a class="cta cta--variant" href="' + esc(v.link) + '" target="_blank" rel="noopener noreferrer sponsored"'
         + ' data-item-id="' + esc(item.id) + '" data-item-name="' + esc(item.title) + '"'
-        + ' aria-label="' + esc(item.title) + (v.label ? " " + esc(v.label) : "") + ' 특가 보러 가기 (새 창)">'
+        + ' aria-label="' + esc(item.title) + (v.label ? " " + esc(v.label) : "") + ' 상품 보기 (새 창)">'
         + (v.swatch ? '<span class="swatch swatch--' + esc(v.swatch) + '" aria-hidden="true"></span>' : "")
-        + esc(v.label || "특가 보기") + arrow + '</a>'
+        + esc(v.label || "상품 보기") + arrow + '</a>'
     ).join("") + '</div>';
   } else if (live) {
     cta = '<a class="cta" href="' + esc(links[0].link) + '" target="_blank" rel="noopener noreferrer sponsored"'
       + ' data-item-id="' + esc(item.id) + '" data-item-name="' + esc(item.title) + '"'
-      + ' aria-label="' + esc(item.title) + ' 특가 보러 가기 (새 창)">특가 보러 가기' + arrow + '</a>';
+      + ' aria-label="' + esc(item.title) + ' 상품 보기 (새 창)">상품 보기' + arrow + '</a>';
   } else {
     cta = '<span class="cta cta--pending" aria-disabled="true"><span>링크 연결 대기 중</span><span class="sub">(곧 오픈)</span></span>';
   }
 
   return '<article class="card ' + (live ? "card--live" : "card--pending") + '">' + media
     + '<div class="card__body">'
-    + '<span class="kicker">' + esc(cat) + "</span>"
+    + '<div class="card__meta">' + badge + (live ? '<span class="seller">쿠팡</span>' : '') + '</div>'
     + '<h3 class="card__title">' + esc(item.title) + "</h3>"
-    + priceBlock + note + cta
+    + cta
     + "</div></article>";
 }
 
@@ -739,7 +904,7 @@ function render() {
     ? list.map(cardHTML).join("")
     : (q
       ? '<div class="empty"><b>검색 결과가 없어요</b>번호(예: 20번)나 상품명을 다시 확인해 보세요.</div>'
-      : '<div class="empty"><b>아직 준비된 특가가 없어요</b>다른 카테고리를 눌러 보세요.</div>');
+      : '<div class="empty"><b>아직 등록된 상품이 없어요</b>다른 카테고리를 눌러 보세요.</div>');
   $("#item-count").textContent = list.length;
   const cat = (state.data.categories || FALLBACK.categories).find((c) => c.id === state.filter);
   $("#filter-label").textContent = q ? "‘" + q + "’ 검색 결과" : (cat ? cat.label : "전체");
