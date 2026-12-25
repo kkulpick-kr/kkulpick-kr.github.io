@@ -32,9 +32,9 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "partnerId": "AF1680101",
-  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
     {
       "id": "all",
@@ -325,6 +325,20 @@
       "discount": null,
       "note": "라벤더색 크림이 펴 바를수록 피부색에 가까워져요 · 라벤더 + 물 크림 38ml",
       "link": "https://link.coupang.com/a/jIxmKutanZ"
+    },
+    {
+      "id": "living-023",
+      "status": "live",
+      "category": "living",
+      "platform": "aliexpress",
+      "title": "DoorDunk 문걸이 농구골대 빨래통 · 지퍼형",
+      "image": "assets/prod_doordunk_hoop_laundry.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "문에 걸어 슛하듯 던지는 빨래 바구니 · 아래 지퍼를 열어 세탁물을 쏟아내요",
+      "link": "https://s.click.aliexpress.com/e/_c3Vf9sNc"
     },
     {
       "id": "slot-digital",

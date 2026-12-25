@@ -480,6 +480,7 @@
   .card__num small{font-size:11px;margin-left:2px}
   .card__badge{background:none;border:0;padding:0;font-size:11px;font-weight:600;height:auto;letter-spacing:-.02em;backdrop-filter:none;color:#79726F}
   .seller{font-size:11px;font-weight:500;color:#79726F}.seller::before{content:"·";margin-right:5px}
+  .platform-label{font-size:10.5px;font-weight:700;color:#9A6A2E;letter-spacing:-.01em;line-height:1.1;margin-top:2px}
   .card__title{font-size:15px;font-weight:700;line-height:1.38;letter-spacing:-.035em;display:block;overflow:visible;word-break:keep-all;overflow-wrap:anywhere}
   .cta{margin-top:3px;width:fit-content;min-height:34px;height:auto;padding:7px 11px;border-radius:8px;font-size:12px;background:#29201D;color:#fff;line-height:1.2;gap:9px}
   .cta svg{width:13px;height:13px}.cta-row{display:flex;gap:6px;margin-top:3px;flex-wrap:wrap}
@@ -628,7 +629,7 @@
       <span class="brand__rule" aria-hidden="true"></span>
       <span class="brand__tag">꿀픽 모음</span>
     </a>
-    <div class="header-meta"><span class="dot"></span>수시 업데이트 · AF1680101</div>
+    <div class="header-meta"><span class="dot"></span>수시 업데이트 · 쿠팡·알리 제휴</div>
   </div>
 </header>
 
@@ -671,7 +672,7 @@
       <span class="brand__tag">@kkulpick_box</span>
     </div>
     <p class="disclosure">
-      <strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 알리익스프레스 제휴 링크를 통한 구매 시에도 수수료를 제공받을 수 있습니다.</strong><br />
+      <strong>이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br />
       상품 가격·재고·배송 조건은 판매처 사정에 따라 실시간으로 변동될 수 있습니다.
     </p>
     <address class="bizinfo" aria-label="사업자 정보">
@@ -679,14 +680,14 @@
       <span>사업장 소재지: 서울특별시 서초구 동산로14길 46-11, 1층 102호(양재동)</span>
     </address>
     <div class="footer__row">
-      <span class="partner-chip"><i aria-hidden="true"></i>운영 AF1680101</span>
+      <span class="partner-chip"><i aria-hidden="true"></i>쿠팡 AF1680101 · 알리 제휴</span>
       <span>© 2026 꿀픽박스 · NMCO</span>
     </div>
   </div>
 </footer>
 
 <noscript>
-  <p class="noscript">상품 목록을 보려면 브라우저에서 JavaScript를 켜 주세요. 이 페이지는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다. 알리익스프레스 제휴 링크를 통한 구매 시에도 수수료를 제공받을 수 있습니다.</p>
+  <p class="noscript">상품 목록을 보려면 브라우저에서 JavaScript를 켜 주세요. 이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 </noscript>
 
 <script>
@@ -835,6 +836,8 @@ function cardHTML(item, index) {
     : (item.link ? [{ label: "", link: item.link }] : []);
   const live = item.status === "live" && links.length > 0;
   const cat = LABELS[item.category] || item.category || "";
+  const isAli = item.platform === "aliexpress";
+  const sellerName = isAli ? "알리익스프레스" : "쿠팡";
   const icon = ICONS[item.category] || ICONS.living;
 
   // 썸네일: 이미지가 있으면 상품 사진, 없으면 카테고리 라인 아이콘
@@ -887,8 +890,9 @@ function cardHTML(item, index) {
 
   return '<article class="card ' + (live ? "card--live" : "card--pending") + '">' + media
     + '<div class="card__body">'
-    + '<div class="card__meta">' + badge + (live ? '<span class="seller">쿠팡</span>' : '') + '</div>'
+    + '<div class="card__meta">' + badge + (live ? '<span class="seller">' + sellerName + '</span>' : '') + '</div>'
     + '<h3 class="card__title">' + esc(item.title) + "</h3>"
+    + (live && isAli ? '<div class="platform-label">알리익스프레스</div>' : '')
     + cta
     + "</div></article>";
 }
