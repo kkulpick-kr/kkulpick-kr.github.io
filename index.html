@@ -595,7 +595,7 @@
     .card__body{padding:0 5px 4px;gap:8px}
     .card__title{font-size:15.5px;min-height:44px;font-weight:650}
     .card__meta{min-height:22px}
-    .cta{min-height:38px;justify-content:space-between;font-size:13px;padding:8px 13px}
+    .cta{min-height:38px;justify-content:center;font-size:13px;padding:8px 13px}
     .cta-row .cta{justify-content:center}
   }
 
@@ -865,7 +865,6 @@ function cardHTML(item, index) {
 
   // 버튼: 연결됨 = 상품 보기 / 준비 중 = 링크 연결 대기 중 (곧 오픈)
   // 링크가 옵션별로 2개 이상이면 옵션 버튼을 나란히, 1개면 기존 단일 버튼
-  const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>';
   let cta;
   if (live && links.length > 1) {
     cta = '<div class="cta-row">' + links.map((v) =>
@@ -873,12 +872,12 @@ function cardHTML(item, index) {
         + ' data-item-id="' + esc(item.id) + '" data-item-name="' + esc(item.title) + '"'
         + ' aria-label="' + esc(item.title) + (v.label ? " " + esc(v.label) : "") + ' 상품 보기 (새 창)">'
         + (v.swatch ? '<span class="swatch swatch--' + esc(v.swatch) + '" aria-hidden="true"></span>' : "")
-        + esc(v.label || "상품 보기") + arrow + '</a>'
+        + esc(v.label || "상품 보기") + '</a>'
     ).join("") + '</div>';
   } else if (live) {
     cta = '<a class="cta" href="' + esc(links[0].link) + '" target="_blank" rel="noopener noreferrer sponsored"'
       + ' data-item-id="' + esc(item.id) + '" data-item-name="' + esc(item.title) + '"'
-      + ' aria-label="' + esc(item.title) + ' 상품 보기 (새 창)">상품 보기' + arrow + '</a>';
+      + ' aria-label="' + esc(item.title) + ' 상품 보기 (새 창)">상품 보기' + '</a>';
   } else {
     cta = '<span class="cta cta--pending" aria-disabled="true"><span>링크 연결 대기 중</span><span class="sub">(곧 오픈)</span></span>';
   }
