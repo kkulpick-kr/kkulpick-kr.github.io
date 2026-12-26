@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "partnerId": "AF1680101",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -339,6 +339,19 @@
       "discount": null,
       "note": "문에 걸어 슛하듯 던지는 빨래 바구니 · 아래 지퍼를 열어 세탁물을 쏟아내요",
       "link": "https://s.click.aliexpress.com/e/_c3Vf9sNc"
+    },
+    {
+      "id": "living-024",
+      "status": "live",
+      "category": "living",
+      "title": "올리웰 귀여운 오리 욕실 청소 집게 · 화이트 3개",
+      "image": "assets/prod_olwell_duck_hair_clip.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "욕실 배수구 머리카락을 손 안 대고 집는 오리 집게 · 벽걸이 가능 · 화이트 3개",
+      "link": "https://link.coupang.com/a/jNo2poA7Ay"
     },
     {
       "id": "slot-digital",
