@@ -891,7 +891,6 @@ function cardHTML(item, index) {
     + '<div class="card__body">'
     + '<div class="card__meta">' + badge + (live ? '<span class="seller">' + sellerName + '</span>' : '') + '</div>'
     + '<h3 class="card__title">' + esc(item.title) + "</h3>"
-    + (live && isAli ? '<div class="platform-label">알리익스프레스</div>' : '')
     + cta
     + "</div></article>";
 }
