@@ -618,6 +618,13 @@
   .hero__panel{background:transparent;border:0;border-radius:0;padding:5px 0 2px}
   .hero__title{margin:0}
   @media(min-width:960px){.hero__panel{padding:6px 0 3px}}
+  /* YouTube subscribe button under hero */
+  .hero__yt{display:flex;margin:2px 0 0}
+  .yt-cta{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px 0 11px;border-radius:999px;background:#fff;border:1px solid #DAD5CE;color:#282421;font-size:12.5px;font-weight:800;letter-spacing:-.02em;box-shadow:0 1px 2px #20120706;transition:background .16s ease,border-color .16s ease,transform .16s ease}
+  .yt-cta:hover{background:#FFF7DE;border-color:#F3BE28}
+  .yt-cta:active{transform:scale(.99)}
+  .yt-cta svg{width:19px;height:19px;flex:0 0 auto;display:block}
+  @media(min-width:960px){.hero__yt{margin-top:4px}.yt-cta{height:38px;font-size:13px;padding:0 16px 0 13px}}
 </style>
 </head>
 <body>
@@ -637,6 +644,12 @@
   <section class="wrap hero" aria-labelledby="hero-title">
     <div class="hero__panel">
       <h1 class="hero__title" id="hero-title">영상 속 꿀픽, 여기서 찾아보세요<span class="hero__period">.</span></h1>
+    </div>
+    <div class="hero__yt">
+      <a class="yt-cta" href="https://www.youtube.com/@kkulpick_box?sub_confirmation=1" target="_blank" rel="noopener noreferrer" aria-label="꿀픽박스 유튜브 채널 구독하기 (새 창)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="4.2" fill="#FF0000"/><path d="M10 8.6v6.8l5.8-3.4L10 8.6Z" fill="#fff"/></svg>
+        <span>유튜브 구독하기</span>
+      </a>
     </div>
   </section>
 
