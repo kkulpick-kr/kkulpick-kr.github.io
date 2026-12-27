@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "partnerId": "AF1680101",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -352,6 +352,19 @@
       "discount": null,
       "note": "욕실 배수구 머리카락을 손 안 대고 집는 오리 집게 · 벽걸이 가능 · 화이트 3개",
       "link": "https://link.coupang.com/a/jNo2poA7Ay"
+    },
+    {
+      "id": "living-025",
+      "status": "live",
+      "category": "living",
+      "title": "윤베라 방수 실리콘 세안 손목밴드 · 1세트 (그린/핑크)",
+      "image": "assets/prod_yunbera_wristband25.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "세안할 때 팔로 흐르는 물을 받아주는 고양이 귀 모양 실리콘 손목밴드 · 물에 헹궈 욕실 벽에 걸어 보관",
+      "link": "https://link.coupang.com/a/jO1CEwqN88"
     },
     {
       "id": "slot-digital",
