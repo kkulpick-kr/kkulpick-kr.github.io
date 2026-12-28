@@ -22,7 +22,9 @@
 <meta property="og:description" content="꿀픽박스 영상에 소개된 생활·주방·뷰티·디지털 꿀픽" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:url" content="https://kkulpick-kr.github.io/" />
-<meta property="og:image" content="https://kkulpick-kr.github.io/assets/og_kkulpick.jpg?v=20261225" />
+<meta property="og:image" content="https://kkulpick-kr.github.io/og-kkulpick-ivory.jpg?v=20261228" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23FFD24C'/%3E%3Cpath d='M32 13c7.2 8.2 12.6 14.2 12.6 21.1A12.6 12.6 0 1 1 19.4 34C19.4 27.1 24.8 21.1 32 13Z' fill='%232E162B'/%3E%3C/svg%3E" />
 <!--
@@ -674,6 +676,12 @@
   .card:hover{border-color:#D6D6D6}
   .catalog-zone{background:#F5F3EF;padding:8px 0 20px}
   .site-footer{background:#F5F3EF;margin-top:0}
+  .tabs-sticky{padding-bottom:0}
+  .tabs{border-bottom:0}
+  .tab[aria-pressed="true"]::after{bottom:0}
+  @media(min-width:960px){.tabs-sticky>.wrap{align-items:flex-end}}
+  .bizinfo a{color:inherit;text-decoration:none}
+  .bizinfo a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -735,10 +743,7 @@
       <strong>이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br />
       상품 가격·재고·배송 조건은 판매처 사정에 따라 실시간으로 변동될 수 있습니다.
     </p>
-    <address class="bizinfo" aria-label="사업자 정보">
-      <span><strong>엔엠컴퍼니</strong></span><span class="sep" aria-hidden="true">·</span><span>사업자등록번호: 570-28-00686</span><br />
-      <span>사업장 소재지: 서울특별시 서초구 동산로14길 46-11, 1층 102호(양재동)</span>
-    </address>
+    <p class="bizinfo"><strong>비즈니스문의 :</strong> <a href="mailto:nmco10888@gmail.com">nmco10888@gmail.com</a></p>
     <div class="footer__row">
       <span class="partner-chip"><i aria-hidden="true"></i>쿠팡 AF1680101 · 알리 제휴</span>
       <span>© 2026 꿀픽박스 · NMCO</span>
