@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "partnerId": "AF1680101",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -365,6 +365,19 @@
       "discount": null,
       "note": "세안할 때 팔로 흐르는 물을 받아주는 고양이 귀 모양 실리콘 손목밴드 · 물에 헹궈 욕실 벽에 걸어 보관",
       "link": "https://link.coupang.com/a/jO1CEwqN88"
+    },
+    {
+      "id": "living-026",
+      "status": "live",
+      "category": "living",
+      "title": "leefy 다기능 손보호대 채칼 · 물받이 세트 (크림)",
+      "image": "assets/prod_leefy_slicer26.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "손보호대에 끼워 슥슥 밀면 감자채·마늘 편·당근 슬라이스가 물받이통에 한 번에 · 통째로 들어서 물만 빼면 돼요",
+      "link": "https://link.coupang.com/a/jQGEFASFk4"
     },
     {
       "id": "slot-digital",
