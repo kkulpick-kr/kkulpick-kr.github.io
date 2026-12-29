@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "partnerId": "AF1680101",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -378,6 +378,19 @@
       "discount": null,
       "note": "손보호대에 끼워 슥슥 밀면 감자채·마늘 편·당근 슬라이스가 물받이통에 한 번에 · 통째로 들어서 물만 빼면 돼요",
       "link": "https://link.coupang.com/a/jQGEFASFk4"
+    },
+    {
+      "id": "living-027",
+      "status": "live",
+      "category": "living",
+      "title": "만능 조리스푼",
+      "image": "assets/prod_spoon27.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "노른자 분리부터 건더기 건지기, 마늘·생강 갈기까지 한 자루로 · 304 스테인리스 · 구멍으로 건더기만 쏙",
+      "link": "https://link.coupang.com/a/jSmbzyrDoq"
     },
     {
       "id": "slot-digital",
