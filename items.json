@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "partnerId": "AF1680101",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -404,6 +404,19 @@
       "discount": null,
       "note": "가방 안쪽 고리에 쏙 걸어 두는 하트 모양 LED 조명 · 터치식 · 약 12초 자동 꺼짐",
       "link": "https://link.coupang.com/a/jT0al2795w"
+    },
+    {
+      "id": "living-029",
+      "status": "live",
+      "category": "living",
+      "title": "마리슈타이거 꿀 디스펜서 L 350ml",
+      "image": "assets/prod_honey29.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "꿀통을 안 뒤집어도 나오는 원터치 꿀 디스펜서 · 유리통 350ml 아이보리 · 엄지로 꾹 누르면 필요한 만큼만",
+      "link": "https://link.coupang.com/a/jUcUhg5P2q"
     },
     {
       "id": "slot-digital",
