@@ -1,6 +1,6 @@
 # 꿀픽박스 · 영상 속 꿀픽
 
-꿀픽박스(YouTube·TikTok @kkulpick_box · 네이버 클립 @kkulpick_kr)의 추천템을 모아 두는 페이지입니다. 생활·뷰티·디지털 영상에 소개된 상품을 모았습니다.
+꿀픽박스(YouTube @꿀픽박스 · TikTok @kkulpick_box · 네이버 클립 @kkulpick_kr)의 추천템을 모아 두는 페이지입니다. 생활·뷰티·디지털 영상에 소개된 상품을 모았습니다.
 GitHub Pages로 `https://kkulpick-kr.github.io/` 에서 열립니다.
 
 - `index.html` — 화면 (디자인·스크립트). 수정할 일 거의 없음
