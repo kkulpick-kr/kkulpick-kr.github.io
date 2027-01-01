@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "partnerId": "AF1680101",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -417,6 +417,19 @@
       "discount": null,
       "note": "꿀통을 안 뒤집어도 나오는 원터치 꿀 디스펜서 · 유리통 350ml 아이보리 · 엄지로 꾹 누르면 필요한 만큼만",
       "link": "https://link.coupang.com/a/jUcUhg5P2q"
+    },
+    {
+      "id": "living-030",
+      "status": "live",
+      "category": "living",
+      "title": "4in1 흡착식 디스펜서",
+      "image": "assets/prod_4zip30.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "반으로 갈라 벽에 붙이는 4in1 흡착식 디스펜서 · 블랙 · 펌프통 4개(개당 55ml) · 쓰던 샴푸·바디워시 덜어 담는 사우나·여행용",
+      "link": "https://link.coupang.com/a/jXj2HYQuXI"
     },
     {
       "id": "slot-digital",
