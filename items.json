@@ -32,7 +32,7 @@
     "주의": "임의의 테스트 링크나 타사 제휴 링크는 넣지 마세요. 가격·재고는 판매처 기준으로 수시로 바뀝니다."
   },
   "brand": "꿀픽박스",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-03",
   "partnerId": "AF1680101",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 및 알리익스프레스 어필리에이트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "categories": [
@@ -430,6 +430,32 @@
       "discount": null,
       "note": "반으로 갈라 벽에 붙이는 4in1 흡착식 디스펜서 · 블랙 · 펌프통 4개(개당 55ml) · 쓰던 샴푸·바디워시 덜어 담는 사우나·여행용",
       "link": "https://link.coupang.com/a/jXj2HYQuXI"
+    },
+    {
+      "id": "living-031",
+      "status": "live",
+      "category": "living",
+      "title": "중력 후추그라인더",
+      "image": "assets/prod_pepper31.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "기울이면 중력 센서가 알아서 갈아 주는 전동 후추그라인더 · 소금·후추 겸용 · 거치대에 올려두면 자동 충전 · 스테인리스",
+      "link": "https://link.coupang.com/a/jUqCmqMIzA"
+    },
+    {
+      "id": "living-032",
+      "status": "live",
+      "category": "living",
+      "title": "마술사 롤링 칼갈이",
+      "image": "assets/prod_sharpener32.jpg",
+      "price": null,
+      "priceText": "지금 특가 확인",
+      "originalPrice": null,
+      "discount": null,
+      "note": "자석 베이스에 칼을 착 붙이고 롤러만 앞뒤로 굴리면 되는 칼갈이 · 각도 15도·20도 선택 · 작은 롤러로 마무리 연마 · 세라믹 칼은 사용 불가",
+      "link": "https://link.coupang.com/a/jUqD9Tt8a4"
     },
     {
       "id": "slot-digital",
